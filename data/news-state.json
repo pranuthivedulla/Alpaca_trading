@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-14T16:50:55.052Z",
+  "checked_at": "2026-12-14T17:05:45.298Z",
   "errors": [],
   "ai_calls": {
-    "2026-12-14": 17
+    "2026-12-14": 18
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -33,6 +33,7 @@
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-selected-viasat-build-160-satellite-buses-equatys": "2026-12-14T13:30:35.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and": "2026-12-14T14:03:34.000Z",
     "edgar-JNJ:0000200406-26-000221": "2026-12-14T14:16:17.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable": "2026-12-14T16:30:00.000Z"
+    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable": "2026-12-14T16:30:00.000Z",
+    "ir-NVDA:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-14T17:00:57.000Z"
   }
 }

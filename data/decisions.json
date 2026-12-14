@@ -785,5 +785,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-14T16:51:12.291Z"
+  },
+  {
+    "id": 26,
+    "at": "2026-12-14",
+    "symbol": "NVDA",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "sources": [
+      "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: NVIDIA published a blog post discussing AI models and building specialized AI systems on its platforms.",
+    "recorded_at": "2026-12-14T17:06:08.152Z"
   }
 ]
