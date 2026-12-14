@@ -15,7 +15,7 @@ Every 15 minutes while the US market is open (8:00 pm to 2:30 am IST), GitHub Ac
 5. **Trade.** Shares that are due are sold first, then new buys are placed as limit orders.
 6. **Record.** Every decision, including every decision not to trade, is saved with its reason in `data/decisions.json`.
 
-A report is emailed at 7:00 pm IST on weekdays, an hour before the market opens.
+A report is emailed once each weekday, before the market opens at 8:00 pm IST. The job tries at 6:40, 6:55, 7:10 and 7:25 pm, because GitHub can start jobs late; only the first run sends.
 
 ## Rules
 

@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # newest saved record, even if this run waited in a queue
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
