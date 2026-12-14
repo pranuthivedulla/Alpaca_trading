@@ -2,6 +2,8 @@
 
 A system that reads US company news, decides whether to trade, and places the orders by itself in an Alpaca **paper** account. No real money is used. The pilot runs from 14 to 18 December 2026.
 
+**Live dashboard:** https://alpacatrading-brown.vercel.app/
+
 ## How it works
 
 Every 15 minutes while the US market is open (8:00 pm to 2:30 am IST), GitHub Actions runs one cycle:
