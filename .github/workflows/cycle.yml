@@ -1,0 +1,39 @@
+name: trading-cycle
+on:
+  schedule:
+    - cron: "5,20,35,50 14-20 * * 1-5"   # UTC, away from the busy full hour; the code also checks the window (14:30-21:00 UTC)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: trading-cycle
+  cancel-in-progress: false
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm ci
+      - run: npm test
+      - run: npm run cycle
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ALPACA_BASE_URL: https://paper-api.alpaca.markets
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          STOP_SWITCH: ${{ secrets.STOP_SWITCH }}
+      - name: Commit decision log
+        if: ${{ !cancelled() }}   # keep the log even if a later step of the cycle failed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "cycle log" && git push)

@@ -1,0 +1,53 @@
+*** SAMPLE WITH INVENTED FIGURES AND COMPANIES. NOT SENT. ***
+
+Subject: Anchorline daily report, Wed, 16 Dec 2026: no trades
+
+Anchorline paper-trading pilot: daily report, Wed, 16 Dec 2026
+Covers 15 Dec, 7:30 pm IST to 16 Dec, 7:30 pm IST. Practice money only.
+
+No trades. All rule checks passed.
+
+RULE CHECKS
+- OK: cash is $100,000.00, above zero.
+- OK: all 26 decisions in this period have a written reason.
+- OK: every buy names a news event with its link.
+- OK: no stock is above the 10.0% cap.
+- OK: no shares are held past the 1-trading-day exit.
+
+TRADES
+- None.
+
+FOR A PERSON TO REVIEW
+- Nothing.
+
+RULE CHANGES BY EMAIL
+- None received.
+
+RULES NOW IN FORCE
+- No stock above 10.0% of the portfolio
+- Each new position is 5.0% of the portfolio
+- Sold after 1 trading day
+- At least 1 approved source for a buy
+
+WHY WE DID NOT TRADE
+- No approved-source news this cycle. (26 times)
+
+WHAT WE HOLD
+- No shares held.
+
+NEWS SOURCES
+- 104 of 104 sources approved.
+- Last checked 16 Dec, 2:15 am IST.
+
+FINISHED TRADES
+- 0 sales filled since the start, against a target of 20. Below target.
+- The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.
+
+RUNNING COST
+- 0 AI calls. Cost $0.00 (free tier). Hosting $0.00 (free tier).
+
+PROFIT AND LOSS
+- Portfolio $100,000.00, of which cash $100,000.00.
+- No change since the start.
+
+Rules version v1.0. Stop switch: off.

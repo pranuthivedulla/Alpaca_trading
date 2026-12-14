@@ -1,0 +1,68 @@
+*** SAMPLE WITH INVENTED FIGURES AND COMPANIES. NOT SENT. ***
+
+Subject: Anchorline daily report, Wed, 16 Dec 2026: 2 orders
+
+Anchorline paper-trading pilot: daily report, Wed, 16 Dec 2026
+Covers 15 Dec, 7:30 pm IST to 16 Dec, 7:30 pm IST. Practice money only.
+
+2 buy orders and 0 sell orders. All rule checks passed. 1 item for a person to review.
+
+RULE CHECKS
+- OK: cash is $90,630.10, above zero.
+- OK: all 27 decisions in this period have a written reason.
+- OK: every buy names a news event with its link.
+- OK: no stock is above the 25.0% cap (largest: EXMA at 5.1%).
+- OK: no shares are held past the 1-trading-day exit.
+
+TRADES
+- BUY EXMA: 99 filled at an average of $50.10.
+  Reason: Strong guidance news with 1 approved source. Size 99 at limit 50.5 (5.0% of equity; held 0.0% before this order). News: Example A raised its full-year outlook.
+  News: https://example.com/exma
+  Rules version: v1.0
+- BUY EXMB: 41 filled at an average of $114.78.
+  Reason: Strong contract news with 1 approved source. Size 41 at limit 115.18 (5.0% of equity; held 0.0% before this order). News: Example B signed a five-year supply contract.
+  News: https://example.com/exmb
+  Rules version: v1.0
+
+FOR A PERSON TO REVIEW
+- EXMD: Surprise of 31.0% is above 25.0%. Not bought; flagged for a person to review.
+  News: https://example.com/exmd
+
+RULE CHANGES BY EMAIL
+- Single-stock cap: 10% to 25% (email of 15 Dec, 11:00 pm IST).
+  Applied. Rules version v1.1. Largest position now: EXMA at 5.1%.
+- Every position opens on a news event with its link (email of 15 Dec, 11:00 pm IST).
+  Not applied. This is a locked rule. It cannot be changed by email.
+
+RULES NOW IN FORCE
+- No stock above 25.0% of the portfolio
+- Each new position is 5.0% of the portfolio
+- Sold after 1 trading day
+- At least 1 approved source for a buy
+
+WHY WE DID NOT TRADE
+- No approved-source news this cycle. (23 times)
+- EXMC: Not strong news under the approved list (kind: other, surprise: n/a). News: Example C named a new finance chief.
+  News: https://example.com/exmc
+
+WHAT WE HOLD
+- EXMA: 99 shares, $5,098.50 (5.1% of the portfolio), up $138.60. Exit: 99 on Wed, 16 Dec 2026.
+- EXMB: 41 shares, $4,683.90 (4.7% of the portfolio), down $22.10. Exit: 41 on Wed, 16 Dec 2026.
+
+NEWS SOURCES
+- 104 of 104 sources approved.
+- Last checked 16 Dec, 2:15 am IST.
+- Problem at the last check: ir-EXAMPLE (HTTP 403).
+
+FINISHED TRADES
+- 0 sales filled since the start, against a target of 20. Below target.
+- The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.
+
+RUNNING COST
+- 4 AI calls. Cost $0.00 (free tier). Hosting $0.00 (free tier).
+
+PROFIT AND LOSS
+- Portfolio $100,412.50, of which cash $90,630.10.
+- Up $412.50 (0.4%) since the start.
+
+Rules version v1.1. Stop switch: off.

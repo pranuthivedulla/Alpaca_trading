@@ -1,0 +1,76 @@
+{
+  "note": "Fictional families and shares, invented for this exercise.",
+  "shown": "Velanthur",
+  "families": [
+    {
+      "name": "Velanthur",
+      "business": "Textiles",
+      "share": 0.12
+    },
+    {
+      "name": "Marudhaven",
+      "business": "Spinning mills",
+      "share": 0.11
+    },
+    {
+      "name": "Ponnarasan",
+      "business": "Foods",
+      "share": 0.1
+    },
+    {
+      "name": "Kurinjivel",
+      "business": "Tea estates",
+      "share": 0.09
+    },
+    {
+      "name": "Thamaraiyur",
+      "business": "Water pumps",
+      "share": 0.09
+    },
+    {
+      "name": "Selvakadu",
+      "business": "Spices",
+      "share": 0.08
+    },
+    {
+      "name": "Aadhiranga",
+      "business": "Property",
+      "share": 0.08
+    },
+    {
+      "name": "Nilavanti",
+      "business": "Jewellery",
+      "share": 0.07
+    },
+    {
+      "name": "Karuvelam",
+      "business": "Timber",
+      "share": 0.06
+    },
+    {
+      "name": "Iyalvanan",
+      "business": "Motor parts",
+      "share": 0.06
+    },
+    {
+      "name": "Muthazhil",
+      "business": "Exports",
+      "share": 0.05
+    },
+    {
+      "name": "Vaigaiyur",
+      "business": "Ceramics",
+      "share": 0.04
+    },
+    {
+      "name": "Sembaruthi",
+      "business": "Dairy",
+      "share": 0.03
+    },
+    {
+      "name": "Chandiraval",
+      "business": "Logistics",
+      "share": 0.02
+    }
+  ]
+}
