@@ -763,5 +763,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-14T16:21:10.885Z"
+  },
+  {
+    "id": 24,
+    "at": "2026-12-14",
+    "symbol": "REGN",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable",
+    "sources": [
+      "https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Ordspono demonstrated high rates of deep and durable responses in patients with relapsed/refractory marginal zone lymphoma in a clinical trial.",
+    "recorded_at": "2026-12-14T16:36:13.973Z"
   }
 ]
