@@ -799,5 +799,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: NVIDIA published a blog post discussing AI models and building specialized AI systems on its platforms.",
     "recorded_at": "2026-12-14T17:06:08.152Z"
+  },
+  {
+    "id": 27,
+    "at": "2026-12-14",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-14T17:21:26.100Z"
   }
 ]

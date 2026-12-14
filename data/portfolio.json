@@ -1,55 +1,55 @@
 {
- "at": "2026-12-14T17:05:45.298Z",
- "equity": 99883.91,
+ "at": "2026-12-14T17:20:58.723Z",
+ "equity": 99821.33,
  "cash": 61488.35,
  "positions": [
   {
    "symbol": "ACM",
    "qty": 60,
-   "value": 4938.9,
-   "gain": 36.3
+   "value": 4941.6,
+   "gain": 39
   },
   {
    "symbol": "BKR",
    "qty": 110,
-   "value": 4930.2,
-   "gain": -20.9
+   "value": 4943.4,
+   "gain": -7.7
   },
   {
    "symbol": "BMRN",
    "qty": 71,
-   "value": 4905.39,
-   "gain": 4.97
+   "value": 4892.255,
+   "gain": -8.165
   },
   {
    "symbol": "KTOS",
    "qty": 150,
-   "value": 4852.5,
-   "gain": -58.5
+   "value": 4866,
+   "gain": -45
   },
   {
    "symbol": "LLY",
    "qty": 3,
-   "value": 4115.3373,
-   "gain": 11.3373
+   "value": 4101.54,
+   "gain": -2.46
   },
   {
    "symbol": "MDT",
    "qty": 52,
-   "value": 4881.76,
-   "gain": -9.88
+   "value": 4879.68,
+   "gain": -11.96
   },
   {
    "symbol": "RKLB",
    "qty": 88,
-   "value": 4974.64,
-   "gain": 51.250056
+   "value": 4964.96,
+   "gain": 41.570056
   },
   {
    "symbol": "VSAT",
    "qty": 73,
-   "value": 4796.83,
-   "gain": -130.67
+   "value": 4743.54,
+   "gain": -183.96
   }
  ],
  "history": [
@@ -86,6 +86,11 @@
   {
    "at": "2026-12-14T17:05:45.298Z",
    "equity": 99883.91,
+   "cash": 61488.35
+  },
+  {
+   "at": "2026-12-14T17:20:58.723Z",
+   "equity": 99821.33,
    "cash": 61488.35
   }
  ]
