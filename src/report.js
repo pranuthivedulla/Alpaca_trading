@@ -82,7 +82,7 @@ export function buildReport({ now, since, decisions, account, positions, news, s
   const check = (ok, good, bad) => `- ${ok ? 'OK' : 'PROBLEM'}: ${ok ? good : bad}`;
   const checks = [
     check(cash >= 0, `cash is ${money(cash)}, above zero.`, `cash is ${money(cash)}, below zero.`),
-    check(!noReason.length, `all ${count(recent.length, 'decision')} in this period ${recent.length === 1 ? 'has' : 'have'} a written reason.`, `${count(noReason.length, 'decision')} without a written reason.`),
+    check(!noReason.length, !recent.length ? 'no decisions to check in this period.' : `all ${count(recent.length, 'decision')} in this period ${recent.length === 1 ? 'has' : 'have'} a written reason.`, `${count(noReason.length, 'decision')} without a written reason.`),
     check(!noLink.length, 'every buy names a news event with its link.', `buys without a news link: ${noLink.map((d) => d.symbol).join(', ')}.`),
     ...(Object.keys(links).length ? [check(!broken.length, `${count(Object.keys(links).length - unconfirmed.length, 'news link')} checked and opening.`, `news links that do not open: ${broken.map(([u, v]) => `${u} (${v})`).join(', ')}.`)] : []),
     ...unconfirmed.map((u) => `- NOT CONFIRMED: this site refuses automated checks, so please open it by hand: ${u}`),
@@ -116,9 +116,11 @@ export function buildReport({ now, since, decisions, account, positions, news, s
   const bought = by('BUY').length;
   const sold = by('SELL').length;
   const problems = checks.filter((c) => c.startsWith('- PROBLEM')).length;
+  const notStarted = !news.checked_at && !decisions.length;
   const headline = [
-    stopped ? 'The stop switch is ON. No trading is taking place.' : null,
-    bought + sold ? `${count(bought, 'buy order')} and ${count(sold, 'sell order')}.` : 'No trades.',
+    notStarted ? 'This is the first report. No trading cycle has run yet. Cycles run while the US market is open, 8:00 pm to 2:30 am IST.' : null,
+    stopped ? (notStarted ? 'The stop switch is ON for now.' : 'The stop switch is ON. No trading is taking place.') : null,
+    notStarted ? null : bought + sold ? `${count(bought, 'buy order')} and ${count(sold, 'sell order')}.` : 'No trades.',
     problems ? `${count(problems, 'rule problem')} to look at.` : 'All rule checks passed.',
     by('FLAG').length ? `${count(by('FLAG').length, 'item')} for a person to review.` : null,
   ].filter(Boolean).join(' ');
@@ -134,7 +136,7 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     section('For a person to review', grouped(by('FLAG')), '- Nothing.'),
     section('Rule changes by email', changes, '- None received.'),
     section('Rules now in force', describeRules(rules).map((r) => `- ${r}`)),
-    section('Why we did not trade', grouped(by('NO_TRADE')), '- No no-trade decisions in this period.'),
+    section('Why we did not trade', grouped(by('NO_TRADE')), notStarted ? '- The first trading cycle has not run yet.' : stopped ? '- The stop switch is ON.' : '- No no-trade decisions in this period.'),
     section('What we hold', holdings.map((h) => `- ${h.symbol}: ${count(h.qty, 'share')}, ${money(h.value)} (${pct(h.share)} of the portfolio), ${h.gain < 0 ? 'down' : 'up'} ${money(Math.abs(h.gain))}.${h.lots.length ? ` Exit: ${h.lots.map((l) => `${l.qty} on ${day(addTradingDays(l.entry, rules.exit_trading_days))}`).join(', ')}.` : ' Not matched to a buy in the log.'}`), '- No shares held.'),
     section('News sources', sourceLines),
     section('Finished trades', [
@@ -148,5 +150,5 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     ]),
     `Rules version ${rules.version}. Stop switch: ${stopped ? 'ON' : 'off'}.`,
   ].join('\n');
-  return { subject: `Anchorline daily report, ${day(now)}: ${bought + sold ? count(bought + sold, 'order') : 'no trades'}${problems ? ', rule problem' : ''}`, body };
+  return { subject: `Anchorline daily report, ${day(now)}: ${bought + sold ? count(bought + sold, 'order') : notStarted ? 'trading has not started yet' : 'no trades'}${problems ? ', rule problem' : ''}`, body };
 }

@@ -34,3 +34,11 @@ test('rule problems are found from the records and reach the subject line', () =
 });
 
 test('the stop switch is stated first', () => assert.match(buildReport({ ...base, stopped: true }).body, /stop switch is ON/));
+
+test('the first report says that trading has not started', () => {
+  const { subject, body } = buildReport({ ...base, decisions: [], news: {}, stopped: true });
+  assert.match(subject, /trading has not started yet/);
+  assert.match(body, /This is the first report.*stop switch is ON for now/);
+  assert.match(body, /The first trading cycle has not run yet/);
+  assert.doesNotMatch(body, /No trades\./);
+});
