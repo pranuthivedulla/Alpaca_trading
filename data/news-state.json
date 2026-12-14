@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-14T15:49:58.826Z",
+  "errors": [],
+  "ai_calls": {
+    "2026-12-14": 16
+  },
+  "seen": {
+    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
+    "edgar-LDOS:0001193125-26-494497": "2026-12-11T21:29:02.000Z",
+    "ir-BMRN:https://investors.biomarin.com/news/news-details/2026/BioMarins-POMBILITI-cipaglucosidase-alfa-atga--OPFOLDA-miglustat-Receive-U-S--Food-and-Drug-Administration-Approval-to-Expand-Treatment-to-Adolescents-12-Years-of-Age-and-Older-With-Late-Onset-Pompe-Disease/default.aspx": "2026-12-11T22:15:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma/default.aspx": "2026-12-12T13:30:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-TECVAYLI-teclistamab-cqyv-plus-TALVEY-talquetamab-tgvs-versus-standard-of-care/default.aspx": "2026-12-12T13:30:00.000Z",
+    "ir-BMY:https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx": "2026-12-12T13:30:00.000Z",
+    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Reduces-Progression-Risk-Versus-Daratumumab-Based-Triplet-in-Earlier-Line-Multiple-Myeloma/default.aspx": "2026-12-12T13:30:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-deep-durable-responses-with-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up/default.aspx": "2026-12-12T16:00:00.000Z",
+    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": "2026-12-12T20:00:00.000Z",
+    "ir-GILD:https://investors.gilead.com/news/news-details/2026/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures/default.aspx": "2026-12-12T20:03:00.000Z",
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-announces-new-data-demonstrating-robust-and-sustained": "2026-12-12T22:00:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-IMAAVY-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/default.aspx": "2026-12-13T14:03:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx": "2026-12-13T22:30:00.000Z",
+    "ir-BMY:https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-Five-Year-Landmark-Survival-Data-for-Breyanzi-in-Second-Line-Large-B-Cell-Lymphoma-and-Highlights-Progress-Across-Its-Next-Generation-CAR-T-Cell-Therapy-Pipeline-at-the-2026-ASH-Annual-Meeting/default.aspx": "2026-12-14T00:00:00.000Z",
+    "ir-BA:http://investors.boeing.com/investors/news/press-release-details/2026/Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets/default.aspx": "2026-12-14T00:08:00.000Z",
+    "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro/default.aspx": "2026-12-14T00:30:00.000Z",
+    "edgar-BKR:0001213900-26-129095": "2026-12-14T11:30:46.000Z",
+    "ir-MDT:https://news.medtronic.com/2026-12-14-Medtronic-completes-acquisition-of-Contego-Medical,-expanding-leadership-in-next-generation-carotid-therapies": "2026-12-14T11:45:00.000Z",
+    "ir-ACM:https://investors.aecom.com/news-releases/news-release-details/aecom-provide-strategic-advisory-services-support-supply-chain": "2026-12-14T11:55:00.000Z",
+    "ir-BMY:https://news.bms.com/news/details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx": "2026-12-14T11:59:00.000Z",
+    "ir-IONQ:https://investors.ionq.com/news/news-details/2026/IonQ-Ranks-No--67-on-2026-Deloitte-Technology-Fast-500-Growing-Revenue-More-Than-1000-in-3-Years/default.aspx": "2026-12-14T12:05:00.000Z",
+    "ir-KTOS:https://ir.kratosdefense.com/news-releases/news-release-details/kratos-receives-approximately-200-million-funding-hypersonic": "2026-12-14T13:00:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Executive-Committee-Retirements-and-Appointments/default.aspx": "2026-12-14T13:00:00.000Z",
+    "ir-GILD:https://investors.gilead.com/news/news-details/2026/U-S--FDA-Accepts-and-EMA-Validates-Applications-for-IslatravirLenacapavir-a-Gilead-and-Merck-Once-Weekly-Oral-Single-Tablet-HIV-Treatment-Regimen/default.aspx": "2026-12-14T13:00:00.000Z",
+    "ir-VSAT:https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys": "2026-12-14T13:30:00.000Z",
+    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-selected-viasat-build-160-satellite-buses-equatys": "2026-12-14T13:30:35.000Z",
+    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and": "2026-12-14T14:03:34.000Z",
+    "edgar-JNJ:0000200406-26-000221": "2026-12-14T14:16:17.000Z"
+  }
+}
