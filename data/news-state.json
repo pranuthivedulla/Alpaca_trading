@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-15T14:35:50.526Z",
+  "checked_at": "2026-12-15T14:50:56.252Z",
   "errors": [],
   "ai_calls": {
     "2026-12-14": 18,
-    "2026-12-15": 11
+    "2026-12-15": 15
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -44,6 +44,12 @@
     "ir-VSAT:https://investors.viasat.com/news-releases/news-release-details/esa-and-viasat-launch-eleosys-d2d-technology-development-engine": "2026-12-15T11:30:00.000Z",
     "edgar-SLB:0001193125-26-496712": "2026-12-15T12:00:06.000Z",
     "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-onesubsea-awarded-sixth-consecutive-umbilical-contract": "2026-12-15T13:08:00.000Z",
-    "ir-AVAV:https://investor.avinc.com/news-releases/news-release-details/p550tm-successfully-completes-mosa-verification-testing": "2026-12-15T14:00:00.000Z"
+    "ir-AVAV:https://investor.avinc.com/news-releases/news-release-details/p550tm-successfully-completes-mosa-verification-testing": "2026-12-15T14:00:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-promising-first-data-for-novel-investigational-CALRmutCD3-T-cell-engaging-antibody-in-essential-thrombocythemia/default.aspx": "2026-12-14T22:30:00.000Z",
+    "ir-PSN:https://investors.parsons.com/news-releases/news-release-details/parsons-awarded-95m-classified-pacom-contract": "2026-12-15T11:30:51.000Z",
+    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Reaffirms-Full-Year-2026-Guidance-and-Provides-Full-Year-2027-Guidance/default.aspx": "2026-12-15T11:45:00.000Z",
+    "edgar-PFE:0000078003-26-000139": "2026-12-15T12:05:38.000Z",
+    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Meets-Primary-Endpoint-and-Outperforms-Standard-of-Care-in-Phase-3-Study/default.aspx": "2026-12-15T13:30:00.000Z",
+    "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-develop-mobile-long-range-surveillance-system-us-army": "2026-12-15T14:00:00.000Z"
   }
 }
