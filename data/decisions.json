@@ -2084,5 +2084,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-15T16:51:20.439Z"
+  },
+  {
+    "id": 78,
+    "at": "2026-12-15",
+    "symbol": "LHX",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx",
+    "sources": [
+      "https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: L3Harris’ advanced propulsion system powered a successful PrSM Increment 4 flight test.",
+    "recorded_at": "2026-12-15T17:06:21.922Z"
   }
 ]

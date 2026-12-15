@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-15T16:51:04.708Z",
+  "checked_at": "2026-12-15T17:05:59.552Z",
   "errors": [],
   "ai_calls": {
     "2026-12-14": 18,
-    "2026-12-15": 16
+    "2026-12-15": 17
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -51,6 +51,7 @@
     "edgar-PFE:0000078003-26-000139": "2026-12-15T12:05:38.000Z",
     "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Meets-Primary-Endpoint-and-Outperforms-Standard-of-Care-in-Phase-3-Study/default.aspx": "2026-12-15T13:30:00.000Z",
     "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-develop-mobile-long-range-surveillance-system-us-army": "2026-12-15T14:00:00.000Z",
-    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Receives-6B-Foreign-Military-Sales-Contract-Extension-for-Mission-Critical-Communications/default.aspx": "2026-12-15T15:00:00.000Z"
+    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Receives-6B-Foreign-Military-Sales-Contract-Extension-for-Mission-Critical-Communications/default.aspx": "2026-12-15T15:00:00.000Z",
+    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx": "2026-12-15T17:00:00.000Z"
   }
 }
