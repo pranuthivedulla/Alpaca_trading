@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { askGemini, makeScorer, parseAnswer, provesRevision } from '../src/ai.js';
+import { askGemini, makeScorer, parseAnswer, provesRevision, toSignal } from '../src/ai.js';
 import { runCycle } from '../src/cycle.js';
 import { DEFAULT_RULES } from '../src/rules.js';
 
@@ -63,7 +63,7 @@ test('a failed or malformed AI answer, or no price, is a recorded no-trade that 
 });
 
 test('answers with made-up items or labels are refused', () => {
-  const one = (e) => JSON.stringify({ events: [{ kind: 'contract', summary: 's', items: [{ item: 1, direction: 'up' }], ...e }] });
+  const one = (e) => JSON.stringify({ events: [{ kind: 'contract', summary: 's', company_role: 'supplier', items: [{ item: 1, direction: 'up' }], ...e }] });
   assert.equal(parseAnswer(one({}), 1).length, 1);
   for (const e of [{ kind: 'buy_now' }, { summary: ' ' }, { items: [{ item: 9, direction: 'up' }] }, { items: [{ item: 1, direction: 'moon' }] }]) assert.throws(() => parseAnswer(one(e), 1));
 });
@@ -96,4 +96,15 @@ test('a brief overload is retried, other errors are not', async () => {
   assert.deepEqual(await run([503, 503, 200]), ['ok', 3]);
   assert.equal((await run([503, 503, 503]))[1], 3);
   assert.equal((await run([400]))[1], 1);
+});
+
+test('a contract counts only when this company is paid to supply, or buys or sells a business', () => {
+  const items = [{ id: 'a', symbol: 'ABC', source_type: 'company', approved: true, is_new: true, event_url: 'https://x.example/1', title: 't', text: 'x' }];
+  const sig = (company_role) => toSignal('ABC', { kind: 'contract', summary: 'A deal.', change_quote: null, company_role, items: [{ item: 1, direction: 'up' }] }, items);
+  for (const r of ['supplier', 'buys_business', 'sells_business']) assert.equal(sig(r).kind, 'contract');
+  assert.equal(sig('customer').kind, 'other');
+  assert.match(sig('customer').summary, /customer paying for it/);
+  assert.equal(sig('other').kind, 'other');
+  assert.equal(sig(undefined).kind, 'other'); // no answer means no contract, never a buy
+  assert.match(sig(undefined).summary, /did not say/);
 });

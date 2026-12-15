@@ -3,6 +3,8 @@
 const URL = 'https://generativelanguage.googleapis.com/v1beta/interactions';
 const KINDS = ['earnings', 'guidance', 'regulator', 'contract', 'dividend_buyback', 'other'];
 const DIRECTIONS = ['up', 'down', 'neutral'];
+const ROLES = ['supplier', 'customer', 'buys_business', 'sells_business', 'other'];
+const COUNTS = ['supplier', 'buys_business', 'sells_business']; // a contract counts only when this company wins the order or does the deal
 const GAP_MS = 4500; // free tier allows 15 calls a minute
 const RETRY_MS = [5000, 20000]; // Gemini is sometimes briefly overloaded
 
@@ -14,11 +16,12 @@ const SCHEMA = {
       type: 'array',
       items: {
         type: 'object',
-        required: ['kind', 'summary', 'change_quote', 'items'],
+        required: ['kind', 'summary', 'change_quote', 'company_role', 'items'],
         properties: {
           kind: { type: 'string', enum: KINDS },
           summary: { type: 'string' },
           change_quote: { type: ['string', 'null'] },
+          company_role: { type: ['string', 'null'], enum: [...ROLES, null] },
           items: {
             type: 'array',
             minItems: 1,
@@ -49,6 +52,7 @@ Event kinds:
 - other: anything else, and anything you are unsure about, including event dates, product news and staff changes.
 
 For each item in an event, give the direction that item itself supports: up (good for the company's value), down (bad) or neutral (unclear or no effect).
+company_role: for contract, say what this company does in the deal: supplier (it will be paid to supply goods or services), customer (it is paying someone else to supply it), buys_business, sells_business, or other. For every other kind, use null.
 change_quote: for guidance, copy word for word the one sentence that says the earlier forecast was raised or cut. If there is no such sentence, the kind is "other". For every other kind, use null.
 Summary: one plain sentence of at most 30 words using only facts in the items. If the items do not state something, do not add it. Never compare with analyst expectations unless an item states them.`;
 
@@ -104,6 +108,10 @@ export function toSignal(symbol, event, items) {
       kind = 'other';
       summary += ' (The AI called this guidance, but no sentence in the news shows an earlier forecast being changed.)';
     }
+  }
+  if (kind === 'contract' && !COUNTS.includes(event.company_role)) {
+    kind = 'other';
+    summary += ` (Not counted as a contract win: ${event.company_role === 'customer' ? 'this company is the customer paying for it' : ROLES.includes(event.company_role) ? 'this company is not the supplier' : 'the AI did not say what part this company plays'}.)`;
   }
   const lead = parts.find((p) => p.source_type === 'edgar') ?? parts[0];
   return {
