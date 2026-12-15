@@ -2114,5 +2114,13 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-15T17:36:05.452Z"
+  },
+  {
+    "id": 81,
+    "at": "2026-12-15",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-15T17:51:12.365Z"
   }
 ]
