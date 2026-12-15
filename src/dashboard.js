@@ -1,6 +1,6 @@
 // Dashboard pages as plain HTML. Pure: data in, page out. Everything is readable without JavaScript.
 import { addTradingDays, openLots } from './rules.js';
-import { START_VALUE, TARGET_TRADES, finishedTrades, aiCallsByDay, changeResult, closeLine, day, describeRules, money, orderStatus, pct, stamp } from './report.js';
+import { START_VALUE, TARGET_TRADES, finishedTrades, aiCallsByDay, changeResult, closeLine, day, describeRules, isoDay, money, orderStatus, pct, stamp } from './report.js';
 
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const link = (url, text = 'Read the news') => (/^https?:\/\//i.test(url ?? '') ? `<a href="${esc(url)}" rel="noopener noreferrer">${text}</a>` : '<span class="quiet">None</span>');
@@ -109,7 +109,7 @@ function page(view, title, intro, body, { portfolio, status }) {
 
 const exitDates = ({ log, rules }, symbol) => openLots(log, symbol).map((l) => short(addTradingDays(l.entry, rules.exit_trading_days))).join(', ') || 'not in the log';
 const finished = (log) => tile('Finished trades', `${finishedTrades(log).length} of ${TARGET_TRADES}`, 'A sale counts once, when every share is sold. A part sale does not count.');
-const closeTile = (rules) => (rules?.close_date ? tile('Pilot close', esc(closeLine(rules).split('. ')[0].replace('Pilot closes ', '')), esc(closeLine(rules).split('. ').slice(1).join('. '))) : '');
+const closeTile = (rules, final) => (final && final.close_date === rules?.close_date ? tile('Final value', money(final.value), `${final.unsold.length ? `${final.unsold.length} unsold at the close, counted at the closing price` : 'Every stock was sold'}. Pilot closed ${esc(isoDay(final.close_date))}`) : rules?.close_date ? tile('Pilot close', esc(closeLine(rules).split('. ')[0].replace('Pilot closes ', '')), esc(closeLine(rules).split('. ').slice(1).join('. '))) : '');
 const stopTile = (status) => tile('Stop switch', !status ? 'Not known yet' : status.stopped ? '■ Stopped' : '✓ Trading allowed', status ? `Since ${stamp(status.since)}` : 'Shown after the first cycle');
 const noFigures = '<p class="quiet empty pad">No account figures yet. They appear after the first trading cycle or daily report.</p>';
 const cashTile = (p) => (p ? tile('Cash', money(p.cash), `${pct(p.cash / p.equity)} of the portfolio`) : '');
@@ -140,7 +140,7 @@ function karthik(data) {
   const calls = Object.entries(aiCallsByDay(news, changes)).sort().reverse();
   const body = [
     portfolioSummary(data),
-    `<div class="tiles">${cashTile(p)}${finished(log)}${stopTile(status)}${closeTile(rules)}</div>`,
+    `<div class="tiles">${cashTile(p)}${finished(log)}${stopTile(status)}${closeTile(rules, data.final)}</div>`,
     section('Every trade', table(['Date', 'Stock', 'Action', 'Result', 'Why', 'News', 'Rules'], trades.map((d) => [`<span class="d">${esc(short(d.at))}</span>`, stock(names, d.symbol), side(d.action), esc(orderStatus(d)), why(d), link(d.event_url), esc(d.rule_version)]), 'No trades yet.')),
     section('Holdings in detail', table(['Stock', '#Shares', '#Value', '#Share of portfolio', '#Gain or loss', 'Sell date'], held(p).map((h) => [stock(names, h.symbol), h.qty, money(h.value), pct(h.value / p.equity), change(h.gain, h.value - h.gain), esc(exitDates(data, h.symbol))]), 'No shares held.')),
     section('Decisions not to trade', table(otherHeads, others.slice(0, 10), 'None recorded yet.') + (others.length > 10 ? `<details><summary>Show earlier decisions (${others.length - 10})</summary>${table(otherHeads, others.slice(10), '')}</details>` : '')),
@@ -171,7 +171,7 @@ function family(data) {
 function anand(data) {
   const { log, portfolio: p, status, rules } = data;
   const worth = held(p).reduce((n, h) => n + h.value, 0);
-  const body = `${portfolioSummary(data)}<div class="tiles">${cashTile(p)}${p ? tile('Stocks held', p.positions.length, `Worth ${money(worth)}`) : ''}${finished(log)}${stopTile(status)}${closeTile(rules)}</div>`;
+  const body = `${portfolioSummary(data)}<div class="tiles">${cashTile(p)}${p ? tile('Stocks held', p.positions.length, `Worth ${money(worth)}`) : ''}${finished(log)}${stopTile(status)}${closeTile(rules, data.final)}</div>`;
   return page('anand', 'Portfolio summary', 'How the pilot is doing overall.', body, data);
 }
 

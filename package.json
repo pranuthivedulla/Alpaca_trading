@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Anchorline Capital news-driven paper-trading pilot.",
   "scripts": {
-    "test": "node --test test/rules.test.js test/cycle.test.js test/sources.test.js test/ai.test.js test/report.test.js test/mail.test.js test/rule-email.test.js test/dashboard.test.js",
+    "test": "node --test test/rules.test.js test/cycle.test.js test/sources.test.js test/ai.test.js test/report.test.js test/mail.test.js test/rule-email.test.js test/dashboard.test.js test/final.test.js",
     "cycle": "node src/run-cycle.js",
     "dashboard": "node spikes/serve-dashboard.mjs",
     "report": "node src/run-report.js"

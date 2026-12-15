@@ -9,7 +9,8 @@ import { readState } from './sources.js';
 import { effectiveRules } from './rule-email.js';
 import { applyRuleEmails, readChanges } from './inbox.js';
 import { checkLinks } from './links.js';
-import { buildReport } from './report.js';
+import { START_VALUE, buildReport } from './report.js';
+import { finalValue } from './final.js';
 import { sendMail } from './mail.js';
 
 loadEnv();
@@ -39,14 +40,25 @@ const recentLinks = decisions.filter((d) => d.event_url && new Date(d.recorded_a
 const account = await broker.account();
 const positions = await broker.positions();
 savePortfolio({ now, account, positions });
-saveStopState(isStopped(process.env.STOP_SWITCH));
+const closeDate = process.env.CLOSE_DATE?.trim() || null;
+saveStopState(isStopped(process.env.STOP_SWITCH), new Date(), closeDate);
+let final = null;
+let finalError = null;
+try {
+  final = await finalValue({ now, closeDate, decisions, start: START_VALUE, closePrice: broker.closePrice });
+  if (final) fs.writeFileSync(new URL('../data/final-value.json', import.meta.url), JSON.stringify({ close_date: closeDate, ...final }, null, 1) + '\n');
+} catch (e) {
+  finalError = e.message; // the report still goes out; the next one tries again
+}
 const { subject, body } = buildReport({
   now, since, decisions,
   account,
   positions,
   news: readState(),
   sources: JSON.parse(fs.readFileSync(new URL('../data/sources.json', import.meta.url), 'utf8')),
-  rules: { ...effectiveRules(readChanges(), now), close_date: process.env.CLOSE_DATE?.trim() || null },
+  rules: { ...effectiveRules(readChanges(), now), close_date: closeDate },
+  final,
+  finalError,
   stopped: isStopped(process.env.STOP_SWITCH),
   ruleChanges: readChanges().filter((c) => new Date(c.recorded_at) > since),
   mailError: mail.error,

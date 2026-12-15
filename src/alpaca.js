@@ -22,6 +22,13 @@ export function makeBroker({ keyId, secret, base = PAPER }) {
       if (!(now - new Date(trade.t) <= MAX_PRICE_AGE_MS)) throw new Error(`Last ${symbol} trade is too old (${trade.t}).`);
       return trade.p;
     },
+    // Closing price of one past day across all US exchanges, not adjusted for later splits or dividends.
+    closePrice: async (symbol, date) => {
+      const { bars } = await call('GET', `/v2/stocks/${encodeURIComponent(symbol)}/bars?timeframe=1Day&start=${date}&end=${date}&feed=sip&adjustment=raw`, undefined, 'https://data.alpaca.markets');
+      const bar = (bars ?? []).find((b) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(b.t)) === date);
+      if (!(bar?.c > 0)) throw new Error(`No closing price for ${symbol} on ${date}.`);
+      return bar.c;
+    },
     openOrders: async () => {
       const orders = await call('GET', '/v2/orders?status=open&limit=500');
       if (orders.length === 500) throw new Error('500 or more open orders; cannot be sure the list is complete.');

@@ -11,7 +11,7 @@ const read = (name, fallback) => {
 
 export default function handler(req, res) {
   const html = render(new URL(req.url, 'http://x').searchParams.get('view'), {
-    log: read('decisions.json', []), portfolio: read('portfolio.json', null), status: read('status.json', null), news: read('news-state.json', null),
+    log: read('decisions.json', []), portfolio: read('portfolio.json', null), status: read('status.json', null), final: read('final-value.json', null), news: read('news-state.json', null),
     sources: read('sources.json', []), changes: read('rule-changes.json', []), families: read('families.json', null), names: read('companies.json', {}), rules: { ...effectiveRules(read('rule-changes.json', [])), close_date: read('status.json', null)?.close_date ?? null },
   });
   res.statusCode = 200;

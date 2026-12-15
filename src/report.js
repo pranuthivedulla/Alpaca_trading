@@ -46,7 +46,17 @@ export function closeLine(r) {
   if (!r.close_date) return null;
   const last = lastBuyDay(r.close_date, r.exit_trading_days);
   if (!last) return `The close date setting "${r.close_date}" is not a date, so new buys are held`;
-  return `Pilot closes ${isoDay(r.close_date)}. Last buys ${isoDay(last)}, so every stock is sold by the close`;
+  return `Pilot closes ${isoDay(r.close_date)}. Last buys ${isoDay(last)}, so every stock is due to be sold by the close. Any left unsold count at that day's closing price`;
+}
+
+// The final value and how it is made up.
+export function finalLines(f, name = (s) => s) {
+  const gain = f.value - START_VALUE;
+  return [
+    `- Final value: ${money(f.value)}, ${gain < 0 ? 'down' : 'up'} ${money(Math.abs(gain))} (${(Math.abs(gain) / START_VALUE * 100).toFixed(2)}%) since the start.`,
+    `- Cash after all sales up to the close on ${isoDay(f.session)}: ${money(f.cash)}.`,
+    ...(f.unsold.length ? f.unsold.map((u) => `- Not sold by the close: ${u.qty} ${name(u.symbol)}, valued at the closing price of ${money(u.price)} each.`) : ['- Every stock was sold, so nothing is estimated.']),
+  ];
 }
 
 export function describeRules(r) {
@@ -105,7 +115,7 @@ function noTrades(list, name) {
     : [`- ${rule}${g.n > 1 ? ` (${g.n} times)` : ''}`]));
 }
 
-export function buildReport({ now, since, decisions, account, positions, news, sources, rules, stopped, links = {}, ruleChanges = [], mailError = null, names = {} }) {
+export function buildReport({ now, since, decisions, account, positions, news, sources, rules, stopped, links = {}, ruleChanges = [], mailError = null, names = {}, final = null, finalError = null }) {
   const today = now.toISOString().slice(0, 10);
   const name = (sym) => (names[sym] ? `${names[sym]} (${sym})` : sym);
   const recent = decisions.filter((d) => new Date(d.recorded_at) > since && new Date(d.recorded_at) <= now);
@@ -199,6 +209,7 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     '',
     headline,
     '',
+    ...(final || finalError ? [section('Final value of the pilot', final ? finalLines(final, name) : [`- PROBLEM: could not be worked out (${line(finalError)}). The next report will try again.`])] : []),
     section('At a glance', glance),
     ...(next.length ? [section(`Due to be sold in tonight's session (${rules.exit_trading_days}-trading-day rule)`, next)] : []),
     section('Trades', trades, '- None.'),
