@@ -1,11 +1,24 @@
 *** SAMPLE WITH INVENTED FIGURES AND COMPANIES. NOT SENT. ***
 
-Subject: Anchorline daily report, Wed, 16 Dec 2026: no trades
+Subject: Anchorline daily report, Wed, 16 Dec 2026: $100,000.00, no trades
 
 Anchorline paper-trading pilot: daily report, Wed, 16 Dec 2026
 Covers 15 Dec, 7:30 pm IST to 16 Dec, 7:30 pm IST. Practice money only.
 
 No trades. All rule checks passed.
+
+AT A GLANCE
+- Portfolio value: $100,000.00, no change since the start.
+- Cash: $100,000.00 (100.0% of the portfolio).
+- Stocks held: none.
+- Finished trades: 0 of 20.
+- Stop switch: off, trading allowed.
+
+TRADES
+- None.
+
+WHAT WE HOLD
+- No shares held.
 
 RULE CHECKS
 - OK: cash is $100,000.00, above zero.
@@ -13,12 +26,6 @@ RULE CHECKS
 - OK: every buy names a news event with its link.
 - OK: no stock is above the 10.0% cap.
 - OK: no shares are held past the 1-trading-day exit.
-
-TRADES
-- None.
-
-FOR A PERSON TO REVIEW
-- Nothing.
 
 RULE CHANGES BY EMAIL
 - None received.
@@ -28,26 +35,19 @@ RULES NOW IN FORCE
 - Each new position is 5.0% of the portfolio
 - Sold after 1 trading day
 - At least 1 approved source for a buy
+- Rules version v1.0.
 
 WHY WE DID NOT TRADE
 - No approved-source news this cycle. (26 times)
-
-WHAT WE HOLD
-- No shares held.
-
-NEWS SOURCES
-- 104 of 104 sources approved.
-- Last checked 16 Dec, 2:15 am IST.
+Full reasons and news links: https://alpacatrading-brown.vercel.app/?view=karthik
 
 FINISHED TRADES
 - 0 sales filled since the start, against a target of 20. Below target.
 - The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.
 
-RUNNING COST
+NEWS SOURCES AND RUNNING COST
+- 104 of 104 sources approved.
+- Last checked 16 Dec, 2:15 am IST.
 - 0 AI calls. Cost $0.00 (free tier). Hosting $0.00 (free tier).
 
-PROFIT AND LOSS
-- Portfolio $100,000.00, of which cash $100,000.00.
-- No change since the start.
-
-Rules version v1.0. Stop switch: off.
+Live dashboard: https://alpacatrading-brown.vercel.app/

@@ -51,6 +51,7 @@ const { subject, body } = buildReport({
   ruleChanges: readChanges().filter((c) => new Date(c.recorded_at) > since),
   mailError: mail.error,
   links: await checkLinks(recentLinks),
+  names: JSON.parse(fs.readFileSync(new URL('../data/companies.json', import.meta.url), 'utf8')),
 });
 await sendMail({ to: process.env.EMAIL_TO, subject, text: body });
 fs.writeFileSync(stateFile, JSON.stringify({ last_sent_at: now.toISOString() }) + '\n');

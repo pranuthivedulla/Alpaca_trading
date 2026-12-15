@@ -44,25 +44,56 @@ export function describeRules(r) {
   ].filter(Boolean);
 }
 
+export const DASHBOARD_URL = 'https://alpacatrading-brown.vercel.app/';
+
 function section(title, lines, empty) {
   return [title.toUpperCase(), ...(lines.length ? lines : [empty]), ''].join('\n');
 }
 
+// A stored reason is "rule check. News: what happened". The report puts what happened first and keeps the rule check word for word.
+const split = (reason) => {
+  const [rule, ...news] = line(reason).split(' News: ');
+  return { rule, news: news.join(' News: ') };
+};
+
 // Same stock and same reason is shown once with a count, so a quiet day is not 26 identical lines.
-function grouped(list) {
+function grouped(list, name) {
   const groups = new Map();
   for (const d of list) {
     const key = `${d.symbol ?? ''}|${line(d.reason)}`;
     groups.set(key, { d, n: (groups.get(key)?.n ?? 0) + 1 });
   }
-  return [...groups.values()].flatMap(({ d, n }) => [
-    `- ${d.symbol ? `${d.symbol}: ` : ''}${line(d.reason)}${n > 1 ? ` (${n} times)` : ''}`,
-    ...(d.event_url ? [`  News: ${d.event_url}`] : []),
-  ]);
+  return [...groups.values()].flatMap(({ d, n }) => {
+    const { rule, news } = split(d.reason);
+    return [
+      `- ${d.symbol ? `${name(d.symbol)}: ` : ''}${news || rule}${n > 1 ? ` (${n} times)` : ''}`,
+      ...(news ? [`  Decision: ${rule}`] : []),
+      ...(d.event_url ? [`  News: ${d.event_url}`] : []),
+    ];
+  });
 }
 
-export function buildReport({ now, since, decisions, account, positions, news, sources, rules, stopped, links = {}, ruleChanges = [], mailError = null }) {
+// No-trade decisions, grouped by the rule that stopped them: one short line per news item, no links.
+// The full written reason and the link of each decision stay on the dashboard.
+const clip = (t, n = 110) => (t.length > n ? `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…` : t);
+function noTrades(list, name) {
+  const groups = new Map();
+  for (const d of list) {
+    const { rule, news } = split(d.reason);
+    const key = rule.replace(/\s*\((?:kind|surprise)[^)]*\)/, '');
+    const g = groups.get(key) ?? { n: 0, items: new Map() };
+    g.n += 1;
+    if (news) g.items.set(`${d.symbol}|${news}`, `  ${d.symbol ? `${name(d.symbol)}: ` : ''}${clip(news)}`);
+    groups.set(key, g);
+  }
+  return [...groups.entries()].flatMap(([rule, g]) => (g.items.size
+    ? [`- ${rule.replace(/\.$/, '')} (${g.n}):`, ...g.items.values()]
+    : [`- ${rule}${g.n > 1 ? ` (${g.n} times)` : ''}`]));
+}
+
+export function buildReport({ now, since, decisions, account, positions, news, sources, rules, stopped, links = {}, ruleChanges = [], mailError = null, names = {} }) {
   const today = now.toISOString().slice(0, 10);
+  const name = (sym) => (names[sym] ? `${names[sym]} (${sym})` : sym);
   const recent = decisions.filter((d) => new Date(d.recorded_at) > since && new Date(d.recorded_at) <= now);
   const by = (action) => recent.filter((d) => d.action === action);
   const equity = Number(account.equity);
@@ -71,9 +102,12 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     symbol: p.symbol, qty: Number(p.qty), value: Number(p.market_value), share: equity > 0 ? Number(p.market_value) / equity : 0,
     gain: Number(p.unrealized_pl), lots: openLots(decisions, p.symbol),
   })).sort((a, b) => b.value - a.value);
+  const invested = holdings.reduce((n, h) => n + h.value, 0);
 
   // Rule checks, worked out from the records and not from what the system meant to do.
-  const overdue = holdings.flatMap((h) => h.lots.map((l) => ({ ...l, symbol: h.symbol, due: addTradingDays(l.entry, rules.exit_trading_days) }))).filter((l) => l.due < today);
+  const lots = holdings.flatMap((h) => h.lots.map((l) => ({ ...l, symbol: h.symbol, due: addTradingDays(l.entry, rules.exit_trading_days) })));
+  const overdue = lots.filter((l) => l.due < today);
+  const dueToday = lots.filter((l) => l.due === today);
   const noReason = recent.filter((d) => !line(d.reason));
   const noLink = by('BUY').filter((d) => !d.event_url);
   const over = holdings.filter((h) => h.share > rules.cap_pct);
@@ -90,12 +124,16 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     check(!overdue.length, `no shares are held past the ${rules.exit_trading_days}-trading-day exit.`, `held past the exit date: ${overdue.map((l) => `${l.qty} ${l.symbol} (due ${l.due})`).join(', ')}.`),
   ];
 
-  const trades = [...by('BUY'), ...by('SELL')].flatMap((d) => [
-    `- ${d.action} ${d.symbol}: ${orderStatus(d)}.`,
-    `  Reason: ${line(d.reason)}`,
-    ...(d.event_url ? [`  News: ${d.event_url}`] : []),
-    `  Rules version: ${d.rule_version}`,
-  ]);
+  const trades = [...by('BUY'), ...by('SELL')].flatMap((d) => {
+    const { rule, news } = split(d.reason);
+    return [
+      `- ${d.action === 'BUY' ? 'Bought' : 'Sold'} ${name(d.symbol)}: ${orderStatus(d)}.`,
+      ...(news ? [`  What happened: ${news}`] : []),
+      `  Rule check: ${rule}`,
+      ...(d.event_url ? [`  News: ${d.event_url}`] : []),
+      `  Rules version: ${d.rule_version}`,
+    ];
+  });
   const changes = ruleChanges.flatMap((c) => [
     `- ${c.parameter}${c.old_value && c.new_value ? `: ${c.old_value} to ${c.new_value}` : ''} (email of ${stamp(c.received_at)}).`,
     `  ${changeResult(c)}${c.applied && c.key === 'cap_pct' ? ` Largest position now: ${holdings.length ? `${holdings[0].symbol} at ${pct(holdings[0].share)}` : 'none held'}.` : ''}`,
@@ -115,15 +153,30 @@ export function buildReport({ now, since, decisions, account, positions, news, s
   const profit = equity - START_VALUE;
   const bought = by('BUY').length;
   const sold = by('SELL').length;
+  const flags = by('FLAG').length;
   const problems = checks.filter((c) => c.startsWith('- PROBLEM')).length;
   const notStarted = !news.checked_at && !decisions.length;
+  const change = profit === 0 ? 'no change' : `${profit < 0 ? 'down' : 'up'} ${money(Math.abs(profit))} (${(Math.abs(profit) / START_VALUE * 100).toFixed(2)}%)`;
+
   const headline = [
     notStarted ? 'This is the first report. No trading cycle has run yet. Cycles run while the US market is open, 8:00 pm to 2:30 am IST.' : null,
     stopped ? (notStarted ? 'The stop switch is ON for now.' : 'The stop switch is ON. No trading is taking place.') : null,
     notStarted ? null : bought + sold ? `${count(bought, 'buy order')} and ${count(sold, 'sell order')}.` : 'No trades.',
     problems ? `${count(problems, 'rule problem')} to look at.` : 'All rule checks passed.',
-    by('FLAG').length ? `${count(by('FLAG').length, 'item')} for a person to review.` : null,
+    flags ? `${count(flags, 'item')} for a person to review.` : null,
   ].filter(Boolean).join(' ');
+
+  const glance = [
+    `- Portfolio value: ${money(equity)}, ${change} since the start.`,
+    `- Cash: ${money(cash)} (${pct(equity > 0 ? cash / equity : 1)} of the portfolio).`,
+    `- Stocks held: ${holdings.length ? `${holdings.length}, worth ${money(invested)}` : 'none'}.`,
+    `- Finished trades: ${sales} of ${TARGET_TRADES}.`,
+    `- Stop switch: ${stopped ? 'ON, no trading' : 'off, trading allowed'}.`,
+  ];
+  const next = [
+    ...dueToday.map((l) => `- Sell ${l.qty} ${name(l.symbol)}, bought ${day(l.entry)}.`),
+    ...overdue.map((l) => `- Sell ${l.qty} ${name(l.symbol)}, overdue since ${day(l.due)}.`),
+  ];
 
   const body = [
     `Anchorline paper-trading pilot: daily report, ${day(now)}`,
@@ -131,24 +184,23 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     '',
     headline,
     '',
-    section('Rule checks', checks),
+    section('At a glance', glance),
+    ...(next.length ? [section(`Due to be sold in tonight's session (${rules.exit_trading_days}-trading-day rule)`, next)] : []),
     section('Trades', trades, '- None.'),
-    section('For a person to review', grouped(by('FLAG')), '- Nothing.'),
+    section('What we hold', holdings.map((h) => `- ${name(h.symbol)}: ${count(h.qty, 'share')}, ${money(h.value)} (${pct(h.share)} of the portfolio), ${h.gain < 0 ? 'down' : 'up'} ${money(Math.abs(h.gain))} since bought.${h.lots.length ? ` Sell date: ${h.lots.map((l) => `${l.qty} on ${day(addTradingDays(l.entry, rules.exit_trading_days))}`).join(', ')}.` : ' Not matched to a buy in the log.'}`), '- No shares held.'),
+    section('Rule checks', checks),
+    ...(flags ? [section('For a person to review', grouped(by('FLAG'), name))] : []),
     section('Rule changes by email', changes, '- None received.'),
-    section('Rules now in force', describeRules(rules).map((r) => `- ${r}`)),
-    section('Why we did not trade', grouped(by('NO_TRADE')), notStarted ? '- The first trading cycle has not run yet.' : stopped ? '- The stop switch is ON.' : '- No no-trade decisions in this period.'),
-    section('What we hold', holdings.map((h) => `- ${h.symbol}: ${count(h.qty, 'share')}, ${money(h.value)} (${pct(h.share)} of the portfolio), ${h.gain < 0 ? 'down' : 'up'} ${money(Math.abs(h.gain))}.${h.lots.length ? ` Exit: ${h.lots.map((l) => `${l.qty} on ${day(addTradingDays(l.entry, rules.exit_trading_days))}`).join(', ')}.` : ' Not matched to a buy in the log.'}`), '- No shares held.'),
-    section('News sources', sourceLines),
+    section('Rules now in force', [...describeRules(rules).map((r) => `- ${r}`), `- Rules version ${rules.version}.`]),
+    section('Why we did not trade', noTrades(by('NO_TRADE'), name).concat(by('NO_TRADE').length ? [`Full reasons and news links: ${DASHBOARD_URL}?view=karthik`] : []), notStarted ? '- The first trading cycle has not run yet.' : stopped ? '- The stop switch is ON.' : '- No no-trade decisions in this period.'),
     section('Finished trades', [
       `- ${count(sales, 'sale')} filled since the start, against a target of ${TARGET_TRADES}.${sales < TARGET_TRADES ? ' Below target.' : ''}`,
       '- The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.',
     ]),
-    section('Running cost', [`- ${count(aiCalls, 'AI call')}. Cost $0.00 (free tier). Hosting $0.00 (free tier).`]),
-    section('Profit and loss', [
-      `- Portfolio ${money(equity)}, of which cash ${money(cash)}.`,
-      `- ${profit === 0 ? 'No change' : `${profit < 0 ? 'Down' : 'Up'} ${money(Math.abs(profit))} (${pct(Math.abs(profit) / START_VALUE)})`} since the start.`,
-    ]),
-    `Rules version ${rules.version}. Stop switch: ${stopped ? 'ON' : 'off'}.`,
+    section('News sources and running cost', [...sourceLines, `- ${count(aiCalls, 'AI call')}. Cost $0.00 (free tier). Hosting $0.00 (free tier).`]),
+    `Live dashboard: ${DASHBOARD_URL}`,
   ].join('\n');
-  return { subject: `Anchorline daily report, ${day(now)}: ${bought + sold ? count(bought + sold, 'order') : notStarted ? 'trading has not started yet' : 'no trades'}${problems ? ', rule problem' : ''}`, body };
+  const tail = [bought && count(bought, 'buy'), sold && count(sold, 'sale')].filter(Boolean).join(', ');
+  const what = tail || (notStarted ? 'trading has not started yet' : 'no trades');
+  return { subject: `Anchorline daily report, ${day(now)}: ${money(equity)}, ${what}${problems ? ', rule problem' : ''}`, body };
 }

@@ -42,3 +42,26 @@ test('the first report says that trading has not started', () => {
   assert.match(body, /The first trading cycle has not run yet/);
   assert.doesNotMatch(body, /No trades\./);
 });
+
+test('the report leads with the figures, names companies and lists tonight\'s sales', () => {
+  const at = { now: new Date('2026-12-15T13:30:00Z'), since: new Date('2026-12-14T13:30:00Z') };
+  const held = { ...base, ...at, rules: { ...rules, exit_trading_days: 1 }, names: { ABC: 'Abc Corp' }, account: { equity: '99800', cash: '94800' },
+    positions: [{ symbol: 'ABC', qty: '10', market_value: '5000', unrealized_pl: '-5' }],
+    decisions: [buy({ at: '2026-12-14', recorded_at: '2026-12-14T15:00:00Z', reason: 'Strong contract news. News: Abc won an order.', fill: { qty: 10, avg_price: 50, at: '2026-12-14T15:00:10Z', final: true } })] };
+  const { subject, body } = buildReport(held);
+  assert.match(subject, /\$99,800\.00, 1 buy$/);
+  assert.ok(body.indexOf('AT A GLANCE') < body.indexOf('RULE CHECKS'));
+  assert.match(body, /Portfolio value: \$99,800\.00, down \$200\.00 \(0\.20%\) since the start/);
+  assert.match(body, /DUE TO BE SOLD[^\n]*\n- Sell 10 Abc Corp \(ABC\), bought Mon, 14 Dec 2026\./);
+  assert.match(body, /Bought Abc Corp \(ABC\): 10 filled[^\n]*\n  What happened: Abc won an order\.\n  Rule check: Strong contract news\./);
+  assert.doesNotMatch(body, /FOR A PERSON TO REVIEW/); // shown only when something needs a person
+});
+
+test('no-trade decisions are grouped by reason, one short line each, without links', () => {
+  const n = (sym, news) => ({ action: 'NO_TRADE', symbol: sym, reason: `Not strong news under the approved list (kind: other, surprise: n/a). News: ${news}`, event_url: 'https://x.example/n', recorded_at: '2026-12-17T15:00:00Z' });
+  const { body } = buildReport({ ...base, names: { ABC: 'Abc Corp' }, decisions: [n('ABC', 'A launch.'), n('DEF', 'A talk.')] });
+  const part = body.slice(body.indexOf('WHY WE DID NOT TRADE'), body.indexOf('FINISHED TRADES'));
+  assert.match(part, /- Not strong news under the approved list \(2\):\n  Abc Corp \(ABC\): A launch\.\n  DEF: A talk\./);
+  assert.doesNotMatch(part, /x\.example/);
+  assert.match(part, /Full reasons and news links: https:\/\/alpacatrading-brown\.vercel\.app\/\?view=karthik/);
+});
