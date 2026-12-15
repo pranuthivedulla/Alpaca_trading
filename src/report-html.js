@@ -47,6 +47,8 @@ export function saleResults(decisions) {
 const PLAIN = [
   [/^Not strong news/, (n) => [`${plural(n, 'news item was', 'news items were')} not strong enough.`, 'We buy only on a regulator’s final decision, a firm contract or business deal, a raised forecast, or a raised dividend or buyback.']],
   [/^No approved-source news this cycle/, (n) => [`${plural(n, 'check')} found nothing new.`, 'We check the news every 15 minutes while the market is open.']],
+  [/^AI scoring failed/, (n) => [`The AI was unavailable ${n === 1 ? 'once' : `${n} times`}.`, 'Nothing was bought on news it could not read. The system tries again at the next check.']],
+  [/^No usable price/, (n) => [`No up-to-date price ${n === 1 ? 'once' : `${n} times`}.`, 'Nothing is bought without one. The system tries again at the next check.']],
 ];
 
 export function buildHtml({ now, decisions, recent, equity, cash, positions, rules, stopped, checks, dueToday, overdue, ruleChanges, mailError, final, finalError, notStarted, unconfirmed, names }) {
@@ -120,12 +122,14 @@ export function buildHtml({ now, decisions, recent, equity, cash, positions, rul
   const groups = new Map();
   for (const d of passed) {
     const rule = split(d.reason).rule.replace(/\s*\((?:kind|surprise)[^)]*\)/, '');
-    const g = groups.get(rule) ?? { n: 0, symbols: new Set() };
+    const key = PLAIN.find(([re]) => re.test(rule))?.[0].source ?? rule;
+    const g = groups.get(key) ?? { n: 0, rule, symbols: new Set() };
     g.n += 1;
     if (d.symbol) g.symbols.add(d.symbol);
-    groups.set(rule, g);
+    groups.set(key, g);
   }
-  const not = [...groups].sort(([, a], [, b]) => (b.symbols.size > 0) - (a.symbols.size > 0)).map(([rule, g]) => {
+  const not = [...groups].sort(([, a], [, b]) => (b.symbols.size > 0) - (a.symbols.size > 0)).map(([, g]) => {
+    const { rule } = g;
     const plain = PLAIN.find(([re]) => re.test(rule))?.[1](g.n);
     const text = plain ? `<b>${plain[0]}</b> ${plain[1]}` : `<b>${esc(rule)}</b>${g.n > 1 ? ` (${g.n} times)` : ''}`;
     return `${text}${g.symbols.size ? `<br>${quiet([...g.symbols].map(nm).join(', '))}` : ''}`;

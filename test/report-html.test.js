@@ -56,3 +56,12 @@ test('layout: text from news cannot add code or unsafe links', () => {
   assert.match(sourceLink('https://www.sec.gov/x'), /SEC filing/);
   assert.match(sourceLink('https://fakesec.gov/x'), /Company news/);
 });
+
+test('layout: technical errors are put in plain words and counted together', () => {
+  const miss = (symbol, reason) => ({ action: 'NO_TRADE', symbol, reason, recorded_at: '2026-12-15T15:00:00Z' });
+  const t = text({ decisions: [miss('ABC', 'AI scoring failed, so no trade; retried next cycle. Gemini HTTP 503: {"error":1}'), miss('XYZ', 'AI scoring failed, so no trade; retried next cycle. Gemini HTTP 500'),
+    miss('XYZ', 'No usable price, so no trade; retried next cycle. Last XYZ trade is too old (2026-12-14T20:00:00Z).')] });
+  assert.match(t, /The AI was unavailable 2 times/);
+  assert.match(t, /No up-to-date price once/);
+  assert.doesNotMatch(t, /HTTP 50|too old/);
+});
