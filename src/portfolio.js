@@ -1,4 +1,4 @@
-// Saves what the dashboard shows: the account after each cycle, and whether trading is stopped.
+// Saves what the dashboard shows: the account after each cycle, whether trading is stopped, and the close date.
 import fs from 'node:fs';
 
 const PORTFOLIO = new URL('../data/portfolio.json', import.meta.url);
@@ -19,6 +19,9 @@ export function savePortfolio(state) {
 }
 
 // Written only when it changes, so a stopped system does not commit every 15 minutes.
-export function saveStopState(stopped, now = new Date()) {
-  if (read(STATUS)?.stopped !== stopped) fs.writeFileSync(STATUS, JSON.stringify({ stopped, since: now.toISOString() }) + '\n');
+export function saveStopState(stopped, now = new Date(), closeDate = null) {
+  const old = read(STATUS);
+  if (old?.stopped === stopped && (old?.close_date ?? null) === closeDate) return;
+  const since = old?.stopped === stopped ? old.since : now.toISOString();
+  fs.writeFileSync(STATUS, JSON.stringify({ stopped, since, close_date: closeDate }) + '\n');
 }

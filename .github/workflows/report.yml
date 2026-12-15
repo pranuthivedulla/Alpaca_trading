@@ -33,6 +33,7 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           STOP_SWITCH: ${{ secrets.STOP_SWITCH }}
+          CLOSE_DATE: ${{ vars.CLOSE_DATE }}   # pilot close date, set in GitHub (Settings > Secrets and variables > Actions > Variables)
       - name: Commit report state
         if: ${{ !cancelled() }}
         run: |

@@ -92,3 +92,22 @@ test('exit fires when the trading-day count is reached', () => {
   assert.equal(ex[0].action, 'SELL');
   assert.equal(ex[0].order.qty, 39);
 });
+
+test('close date: no buy whose sale would fall after the close; a weekend close means the last buys are two days before', async () => {
+  const { closeBlocksBuy, lastBuyDay } = await import('../src/rules.js');
+  assert.equal(closeBlocksBuy(null, '2026-12-17', 1), null);
+  assert.equal(closeBlocksBuy('2026-12-20', '2026-12-17', 1), null); // Thu buy, sold Fri 18
+  assert.match(closeBlocksBuy('2026-12-20', '2026-12-18', 1), /due for sale on 2026-12-21, after the close/); // Fri buy would sell Mon
+  assert.match(closeBlocksBuy('20 Dec', '2026-12-17', 1), /not a date/);
+  assert.equal(lastBuyDay('2026-12-20', 1), '2026-12-17');
+  assert.equal(lastBuyDay('2026-12-18', 1), '2026-12-17');
+  assert.equal(lastBuyDay('2026-12-20', 3), '2026-12-15');
+});
+
+test('a buy is refused when the pilot closes before its sale date, and allowed otherwise', () => {
+  const fri = evaluateBuy({ ...base, today: '2026-12-18', rules: { ...base.rules, exit_trading_days: 1, close_date: '2026-12-20' }, signal: sig() });
+  assert.equal(fri.action, 'NO_TRADE');
+  assert.match(fri.reason, /closes on 2026-12-20/);
+  const thu = evaluateBuy({ ...base, today: '2026-12-17', rules: { ...base.rules, exit_trading_days: 1, close_date: '2026-12-20' }, signal: sig() });
+  assert.equal(thu.action, 'BUY');
+});

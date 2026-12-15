@@ -46,7 +46,7 @@ const { subject, body } = buildReport({
   positions,
   news: readState(),
   sources: JSON.parse(fs.readFileSync(new URL('../data/sources.json', import.meta.url), 'utf8')),
-  rules: effectiveRules(readChanges(), now),
+  rules: { ...effectiveRules(readChanges(), now), close_date: process.env.CLOSE_DATE?.trim() || null },
   stopped: isStopped(process.env.STOP_SWITCH),
   ruleChanges: readChanges().filter((c) => new Date(c.recorded_at) > since),
   mailError: mail.error,

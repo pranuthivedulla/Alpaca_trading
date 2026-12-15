@@ -39,6 +39,29 @@ export function addTradingDays(isoDate, n) {
   return d.toISOString().slice(0, 10);
 }
 
+// Close date (agreed 15 Dec 2026): the pilot is valued at the prices its stocks actually sold for, so no buy is made
+// whose sale would fall after the close. The date comes from the CLOSE_DATE setting, never from code.
+// Returns the reason a buy is not allowed, or null.
+export function closeBlocksBuy(closeDate, today, exitDays) {
+  if (closeDate == null || closeDate === '') return null;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(closeDate)) return `The close date setting "${closeDate}" is not a date (YYYY-MM-DD), so new buys are held.`;
+  const sellOn = addTradingDays(today, exitDays);
+  return sellOn > closeDate ? `The pilot closes on ${closeDate}. A buy today would be due for sale on ${sellOn}, after the close.` : null;
+}
+
+// Last trading day a buy can be made before the close, or null.
+export function lastBuyDay(closeDate, exitDays) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(closeDate ?? '')) return null;
+  const d = new Date(`${closeDate}T00:00:00Z`);
+  for (let i = 0; i < 30; i += 1) {
+    const iso = d.toISOString().slice(0, 10);
+    const wd = d.getUTCDay();
+    if (wd !== 0 && wd !== 6 && addTradingDays(iso, exitDays) <= closeDate) return iso;
+    d.setUTCDate(d.getUTCDate() - 1);
+  }
+  return null;
+}
+
 // Approved strong-news list. Direction is OPEN: the list says "raised or cut" for guidance,
 // but the brief does not say whether a cut can trigger a buy. Code buys only on positive direction.
 export function isStrongNews(signal, rules) {
@@ -89,6 +112,8 @@ export function evaluateBuy({ signal, equity, cash, position, rules, today, stoc
   }
 
   if (rules.pause_buys) return no('New buys are paused by a rule change.');
+  const closed = closeBlocksBuy(rules.close_date, today, rules.exit_trading_days);
+  if (closed) return no(closed);
   if (rules.avoid_symbols?.includes(signal.symbol)) return no(`${signal.symbol} is on the list of stocks to avoid.`);
   if (rules.max_buys_per_day != null && buysToday >= rules.max_buys_per_day) return no(`The limit of ${rules.max_buys_per_day} new buys a day has been reached.`);
   if (rules.max_positions != null && !position && stocksHeld >= rules.max_positions) return no(`The limit of ${rules.max_positions} stocks held at once has been reached.`);

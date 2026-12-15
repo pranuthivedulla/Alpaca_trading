@@ -51,6 +51,7 @@ One link, three views, no login: `?view=karthik` (everything), `?view=family` (o
 - A finished trade is a sale that sells every share. A part sale does not count; shares bought in more than one go and sold together count as one trade.
 - Sales are limit orders, never market orders.
 - On the day the pilot is closed, the portfolio is valued at the prices its stocks actually sold for.
+- The close date is the `CLOSE_DATE` setting in GitHub (Settings > Secrets and variables > Actions > Variables), as YYYY-MM-DD. No buy is made whose sale would fall after it, so every stock is sold by the close. It is not written in the code. Stocks a 1% limit sale could not sell by then are not yet valued by any agreed rule.
 
 ## Run it yourself
 

@@ -1,5 +1,5 @@
 // Daily report text. Pure: it takes the log and account state and returns a subject and body. It sends nothing.
-import { addTradingDays, openLots } from './rules.js';
+import { addTradingDays, lastBuyDay, openLots } from './rules.js';
 
 export const START_VALUE = 100000; // practice money at the start of the pilot
 export const TARGET_TRADES = 20;
@@ -38,12 +38,23 @@ export function changeResult(c) {
   return `${c.from ? `Accepted, starting ${day(c.from)}` : 'Applied'}${c.until ? `, until ${day(c.until)}` : ''}. Rules version ${c.rule_version}.`;
 }
 
+// "2026-12-20" -> "Sun, 20 Dec 2026". Noon UTC is the same date in India.
+export const isoDay = (iso) => day(new Date(`${iso}T12:00:00Z`));
+
+// One line on the pilot close, or null when no close date is set.
+export function closeLine(r) {
+  if (!r.close_date) return null;
+  const last = lastBuyDay(r.close_date, r.exit_trading_days);
+  if (!last) return `The close date setting "${r.close_date}" is not a date, so new buys are held`;
+  return `Pilot closes ${isoDay(r.close_date)}. Last buys ${isoDay(last)}, so every stock is sold by the close`;
+}
+
 export function describeRules(r) {
   return [
     `No stock above ${pct(r.cap_pct)} of the portfolio`, `Each new position is ${pct(r.size_pct)} of the portfolio`, `Sold after ${count(r.exit_trading_days, 'trading day')}`, `At least ${count(r.min_approved_sources, 'approved source')} for a buy`,
     r.min_cash_pct > 0 && `At least ${pct(r.min_cash_pct)} of the portfolio kept in cash`, r.max_trade_usd != null && `No more than ${money(r.max_trade_usd)} in one buy`,
     r.max_positions != null && `No more than ${count(r.max_positions, 'stock')} held at once`, r.max_buys_per_day != null && `No more than ${count(r.max_buys_per_day, 'new buy')} a day`,
-    r.pause_buys && 'New buys are paused', r.avoid_symbols?.length && `Not buying: ${r.avoid_symbols.join(', ')}`,
+    r.pause_buys && 'New buys are paused', r.avoid_symbols?.length && `Not buying: ${r.avoid_symbols.join(', ')}`, closeLine(r),
   ].filter(Boolean);
 }
 
@@ -175,7 +186,8 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     `- Stocks held: ${holdings.length ? `${holdings.length}, worth ${money(invested)}` : 'none'}.`,
     `- Finished trades: ${sales} of ${TARGET_TRADES}.`,
     `- Stop switch: ${stopped ? 'ON, no trading' : 'off, trading allowed'}.`,
-  ];
+    rules?.close_date ? `- ${closeLine(rules)}.` : null,
+  ].filter(Boolean);
   const next = [
     ...dueToday.map((l) => `- Sell ${l.qty} ${name(l.symbol)}, bought ${day(l.entry)}.`),
     ...overdue.map((l) => `- Sell ${l.qty} ${name(l.symbol)}, overdue since ${day(l.due)}.`),

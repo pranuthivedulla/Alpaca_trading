@@ -11,7 +11,8 @@ import { runCycle } from './cycle.js';
 
 loadEnv();
 
-saveStopState(isStopped(process.env.STOP_SWITCH));
+const closeDate = process.env.CLOSE_DATE?.trim() || null;
+saveStopState(isStopped(process.env.STOP_SWITCH), new Date(), closeDate);
 if (isStopped(process.env.STOP_SWITCH)) {
   console.log('STOP_SWITCH is not set to "off". No cycle run.');
   process.exit(0);
@@ -30,7 +31,7 @@ if (!inWindow && process.env.FORCE_CYCLE !== '1') {
 const mail = await applyRuleEmails({ now }); // changes apply from this cycle on
 for (const c of mail.added) console.log(`Rule email: ${c.parameter}: ${c.applied ? `applied, now ${c.new_value}` : 'not applied'}`);
 if (mail.error) console.log(`Rule emails could not be read: ${mail.error}`);
-const rules = effectiveRules(readChanges(), now);
+const rules = { ...effectiveRules(readChanges(), now), close_date: closeDate };
 const broker = brokerFromEnv();
 
 let news;
