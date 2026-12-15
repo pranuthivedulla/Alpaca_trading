@@ -50,11 +50,11 @@ export function closeLine(r) {
 }
 
 // GitHub can start a scheduled run many hours late, which would use up the day's one email. Returns why not to send, or null.
-// Weekdays: nothing before 6:30 pm IST. Weekends: only a run started by hand (to see the final value early).
+// Weekdays: nothing before 7:00 pm IST. Weekends: only a run started by hand (to see the final value early).
 export function notYet(now, event) {
   const t = new Date(now.getTime() + 330 * 60000); // India time, read through the UTC getters
   if ([0, 6].includes(t.getUTCDay())) return event === 'schedule' ? 'A scheduled run started late, on a weekend. No report sent.' : null;
-  return t.getUTCHours() * 60 + t.getUTCMinutes() < 18 * 60 + 30 ? 'It is before 6:30 pm IST. No report sent.' : null;
+  return t.getUTCHours() * 60 + t.getUTCMinutes() < 19 * 60 ? 'It is before 7:00 pm IST. No report sent.' : null;
 }
 
 // The final value and how it is made up.

@@ -1,8 +1,8 @@
 name: daily-report
 on:
   schedule:
-    # 6:40, 6:55, 7:10 and 7:25 pm IST. GitHub may start jobs late or skip them; the first run sends and the rest stop.
-    - cron: "10,25,40,55 13 * * 1-5"
+    # 7:01, 7:08, 7:15 and 7:22 pm IST, never before 7:00 (also checked in code). GitHub may start jobs late or skip them; the first run sends and the rest stop.
+    - cron: "31,38,45,52 13 * * 1-5"
   workflow_dispatch: {}
 permissions:
   contents: write

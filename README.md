@@ -15,7 +15,7 @@ Every 15 minutes while the US market is open (8:00 pm to 2:30 am IST), GitHub Ac
 5. **Trade.** Shares that are due are sold first, then new buys are placed as limit orders.
 6. **Record.** Every decision, including every decision not to trade, is saved with its reason in `data/decisions.json`.
 
-A report is emailed once each weekday, before the market opens at 8:00 pm IST. The job tries at 6:40, 6:55, 7:10 and 7:25 pm, because GitHub can start jobs late; only the first run sends.
+A report is emailed once each weekday, before the market opens at 8:00 pm IST. The job tries several times between 7:00 and 7:30 pm, because GitHub can start jobs late; only the first run sends.
 
 ## Rules
 
@@ -47,7 +47,7 @@ One link, three views, no login: `?view=karthik` (everything), `?view=family` (o
 - Negative news never triggers a trade.
 - Prices come from one exchange (IEX) and must be under 15 minutes old.
 - US market holidays are not handled. None fall in the pilot week.
-- Scheduled runs on GitHub can start many hours late or not at all, so an outside timer also starts them. The report never goes out before 6:30 pm IST on a weekday.
+- Scheduled runs on GitHub can start many hours late or not at all, so an outside timer also starts them. The report never goes out before 7:00 pm IST on a weekday; if every try is late, it is sent late rather than not at all.
 - A finished trade is a sale that sells every share. A part sale does not count; shares bought in more than one go and sold together count as one trade.
 - Sales are limit orders, never market orders.
 - On the day the pilot is closed, the portfolio is valued at the prices its stocks actually sold for.
