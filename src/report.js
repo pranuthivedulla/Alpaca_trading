@@ -3,6 +3,8 @@ import { addTradingDays, openLots } from './rules.js';
 
 export const START_VALUE = 100000; // practice money at the start of the pilot
 export const TARGET_TRADES = 20;
+// A finished trade is a sale that sold every share it asked to sell. A part sale is not one (agreed 15 Dec).
+export const finishedTrades = (decisions) => decisions.filter((d) => d.action === 'SELL' && d.fill?.status === 'filled');
 
 export const money = (n) => `${n < 0 ? '-' : ''}$${Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 export const pct = (x) => `${(x * 100).toFixed(1)}%`;
@@ -149,7 +151,7 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     ...(news.errors ?? []).map((e) => `- Problem at the last check: ${e.source_id} (${line(e.error)}).`),
   ];
 
-  const sales = decisions.filter((d) => d.action === 'SELL' && d.fill?.qty > 0).length;
+  const sales = finishedTrades(decisions).length;
   const profit = equity - START_VALUE;
   const bought = by('BUY').length;
   const sold = by('SELL').length;
@@ -194,8 +196,8 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     section('Rules now in force', [...describeRules(rules).map((r) => `- ${r}`), `- Rules version ${rules.version}.`]),
     section('Why we did not trade', noTrades(by('NO_TRADE'), name).concat(by('NO_TRADE').length ? [`Full reasons and news links: ${DASHBOARD_URL}?view=karthik`] : []), notStarted ? '- The first trading cycle has not run yet.' : stopped ? '- The stop switch is ON.' : '- No no-trade decisions in this period.'),
     section('Finished trades', [
-      `- ${count(sales, 'sale')} filled since the start, against a target of ${TARGET_TRADES}.${sales < TARGET_TRADES ? ' Below target.' : ''}`,
-      '- The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.',
+      `- ${count(sales, 'sale')} fully filled since the start, against a target of ${TARGET_TRADES}.${sales < TARGET_TRADES ? ' Below target.' : ''}`,
+      '- A sale counts only when every share it asked to sell was sold. A part sale does not count. The rest of the definition is not agreed yet.',
     ]),
     section('News sources and running cost', [...sourceLines, `- ${count(aiCalls, 'AI call')}. Cost $0.00 (free tier). Hosting $0.00 (free tier).`]),
     `Live dashboard: ${DASHBOARD_URL}`,

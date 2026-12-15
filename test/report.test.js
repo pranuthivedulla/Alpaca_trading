@@ -15,7 +15,7 @@ test('a quiet day is reported plainly and repeated reasons are counted once', ()
   const { subject, body } = buildReport({ ...base, decisions: [n('2026-12-17T15:00:00Z'), n('2026-12-17T15:15:00Z'), n('2026-12-16T15:00:00Z')] });
   assert.match(subject, /no trades/);
   assert.match(body, /No news\. \(2 times\)/);
-  assert.match(body, /0 sales filled.*Below target/);
+  assert.match(body, /0 sales fully filled.*Below target/);
   assert.match(body, /3 AI calls/);
   assert.match(body, /1 source waiting/);
 });
@@ -64,4 +64,14 @@ test('no-trade decisions are grouped by reason, one short line each, without lin
   assert.match(part, /- Not strong news under the approved list \(2\):\n  Abc Corp \(ABC\): A launch\.\n  DEF: A talk\./);
   assert.doesNotMatch(part, /x\.example/);
   assert.match(part, /Full reasons and news links: https:\/\/alpacatrading-brown\.vercel\.app\/\?view=karthik/);
+});
+
+test('a part sale is not a finished trade; a full sale is', async () => {
+  const { finishedTrades } = await import('../src/report.js');
+  const sell = (status, qty) => ({ action: 'SELL', symbol: 'ABC', fill: { status, qty, final: true } });
+  const log = [buy(), sell('expired', 4), sell('filled', 6), sell('partially_filled', 2)];
+  assert.equal(finishedTrades(log).length, 1);
+  const { body } = buildReport({ ...base, decisions: log });
+  assert.match(body, /Finished trades: 1 of 20/);
+  assert.match(body, /A part sale does not count/);
 });

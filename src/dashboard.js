@@ -1,6 +1,6 @@
 // Dashboard pages as plain HTML. Pure: data in, page out. Everything is readable without JavaScript.
 import { addTradingDays, openLots } from './rules.js';
-import { START_VALUE, TARGET_TRADES, aiCallsByDay, changeResult, day, describeRules, money, orderStatus, pct, stamp } from './report.js';
+import { START_VALUE, TARGET_TRADES, finishedTrades, aiCallsByDay, changeResult, day, describeRules, money, orderStatus, pct, stamp } from './report.js';
 
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const link = (url, text = 'Read the news') => (/^https?:\/\//i.test(url ?? '') ? `<a href="${esc(url)}" rel="noopener noreferrer">${text}</a>` : '<span class="quiet">None</span>');
@@ -107,9 +107,8 @@ function page(view, title, intro, body, { portfolio, status }) {
 <footer><div class="wrap">Practice money in a paper-trading account. Not investment advice. Times are Indian Standard Time.</div></footer><script>${SCRIPT}</script></body></html>`;
 }
 
-const sales = (log) => log.filter((d) => d.action === 'SELL' && d.fill?.qty > 0);
 const exitDates = ({ log, rules }, symbol) => openLots(log, symbol).map((l) => short(addTradingDays(l.entry, rules.exit_trading_days))).join(', ') || 'not in the log';
-const finished = (log) => tile('Finished trades', `${sales(log).length} of ${TARGET_TRADES}`, 'Each filled sale counts once. This definition is not agreed yet.');
+const finished = (log) => tile('Finished trades', `${finishedTrades(log).length} of ${TARGET_TRADES}`, 'A sale counts only when every share is sold; a part sale does not. The rest of the definition is not agreed yet.');
 const stopTile = (status) => tile('Stop switch', !status ? 'Not known yet' : status.stopped ? '■ Stopped' : '✓ Trading allowed', status ? `Since ${stamp(status.since)}` : 'Shown after the first cycle');
 const noFigures = '<p class="quiet empty pad">No account figures yet. They appear after the first trading cycle or daily report.</p>';
 const cashTile = (p) => (p ? tile('Cash', money(p.cash), `${pct(p.cash / p.equity)} of the portfolio`) : '');

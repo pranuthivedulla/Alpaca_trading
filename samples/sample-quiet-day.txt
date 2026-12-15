@@ -42,8 +42,8 @@ WHY WE DID NOT TRADE
 Full reasons and news links: https://alpacatrading-brown.vercel.app/?view=karthik
 
 FINISHED TRADES
-- 0 sales filled since the start, against a target of 20. Below target.
-- The committee has not yet agreed how a finished trade is counted. This counts each filled sale once.
+- 0 sales fully filled since the start, against a target of 20. Below target.
+- A sale counts only when every share it asked to sell was sold. A part sale does not count. The rest of the definition is not agreed yet.
 
 NEWS SOURCES AND RUNNING COST
 - 104 of 104 sources approved.

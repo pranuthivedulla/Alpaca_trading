@@ -49,7 +49,7 @@ One link, three views, no login: `?view=karthik` (everything), `?view=family` (o
 - US market holidays are not handled. None fall in the pilot week.
 - Scheduled runs on GitHub can start several minutes late.
 
-Still to be agreed: the committee's view on the 1% price limits, the exit order type, how finished trades are counted (now: each filled sale) and how the portfolio is valued on the day it is closed.
+Still to be agreed: the committee's view on the 1% price limits, the exit order type, how finished trades are counted beyond the agreed part (a sale counts only when every share is sold; a part sale does not) and how the portfolio is valued on the day it is closed.
 
 ## Run it yourself
 
