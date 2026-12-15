@@ -6,7 +6,7 @@ export const DEFAULT_RULES = {
   cap_pct: 0.10,            // single-stock cap; changeable by email during the pilot
   size_pct: 0.05,           // fixed size per new position (approved)
   exit_trading_days: 1,     // sold 1 trading day after the buy (decided by user, 13 Dec 2026; the brief allows up to 3)
-  limit_buffer_pct: 0.01,   // user-approved 1%; committee to approve before pilot
+  limit_buffer_pct: 0.01,   // 1% for buys and sells (agreed 15 Dec 2026)
   earnings_threshold: 0.05, // strong news: earnings beat of at least 5% (approved)
   flag_surprise_pct: 0.25,  // surprises above 25% are flagged, not bought (approved)
   min_approved_sources: 1,  // one approved source is enough: the company's own news or its SEC filing (decided by user, 13 Dec 2026)
@@ -147,7 +147,7 @@ export function openLots(decisions, symbol) {
 }
 
 // Exits: each purchase is sold exit_trading_days after it filled, on its own date.
-// Exit order type is OPEN (limit with buffer shown here; committee to decide market vs limit).
+// Exits are limit orders, 1% below the last price (agreed 15 Dec 2026).
 export function evaluateExits({ positions, decisions, prices, rules, today }) {
   const out = [];
   for (const p of positions) {

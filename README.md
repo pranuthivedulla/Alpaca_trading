@@ -49,8 +49,8 @@ One link, three views, no login: `?view=karthik` (everything), `?view=family` (o
 - US market holidays are not handled. None fall in the pilot week.
 - Scheduled runs on GitHub can start several minutes late.
 - A finished trade is a sale that sells every share. A part sale does not count; shares bought in more than one go and sold together count as one trade.
-
-Still to be agreed: the committee's view on the 1% price limits, the exit order type and how the portfolio is valued on the day it is closed.
+- Sales are limit orders, never market orders.
+- On the day the pilot is closed, the portfolio is valued at the prices its stocks actually sold for.
 
 ## Run it yourself
 
