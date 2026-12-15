@@ -73,5 +73,6 @@ test('a part sale is not a finished trade; a full sale is', async () => {
   assert.equal(finishedTrades(log).length, 1);
   const { body } = buildReport({ ...base, decisions: log });
   assert.match(body, /Finished trades: 1 of 20/);
-  assert.match(body, /A part sale does not count/);
+  assert.match(body, /A part sale does not count. Shares bought in more than one go and sold together count as one trade/);
+  assert.doesNotMatch(body, /not agreed/);
 });

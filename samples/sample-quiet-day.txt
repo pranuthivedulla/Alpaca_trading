@@ -43,7 +43,7 @@ Full reasons and news links: https://alpacatrading-brown.vercel.app/?view=karthi
 
 FINISHED TRADES
 - 0 sales fully filled since the start, against a target of 20. Below target.
-- A sale counts only when every share it asked to sell was sold. A part sale does not count. The rest of the definition is not agreed yet.
+- A sale counts only when every share it asked to sell was sold. A part sale does not count. Shares bought in more than one go and sold together count as one trade.
 
 NEWS SOURCES AND RUNNING COST
 - 104 of 104 sources approved.
