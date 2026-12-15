@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildReport } from '../src/report.js';
+import { buildReport, notYet } from '../src/report.js';
 import { DEFAULT_RULES } from '../src/rules.js';
 
 const rules = { ...DEFAULT_RULES, exit_trading_days: 3, min_approved_sources: 2 }; // fixed here so the logic is tested whatever the current settings are
@@ -75,4 +75,15 @@ test('a part sale is not a finished trade; a full sale is', async () => {
   assert.match(body, /Finished trades: 1 of 20/);
   assert.match(body, /A part sale does not count. Shares bought in more than one go and sold together count as one trade/);
   assert.doesNotMatch(body, /not agreed/);
+});
+
+test('a late scheduled run cannot use up the day\'s report', () => {
+  const at = (iso, event = 'schedule') => notYet(new Date(iso), event);
+  assert.match(at('2026-12-15T11:04:00Z'), /before 6:30 pm/); // what happened on 15 Dec
+  assert.match(at('2026-12-15T19:00:00Z'), /before 6:30 pm/); // 12:30 am on the 16th in India
+  assert.match(at('2026-12-16T12:59:00Z', 'workflow_dispatch'), /before 6:30 pm/);
+  assert.equal(at('2026-12-16T13:00:00Z'), null);
+  assert.equal(at('2026-12-16T13:30:00Z', 'workflow_dispatch'), null);
+  assert.match(at('2026-12-19T05:00:00Z'), /weekend/);
+  assert.equal(at('2026-12-18T21:25:00Z', 'workflow_dispatch'), null); // Saturday 2:55 am in India, by hand
 });

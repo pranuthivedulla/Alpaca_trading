@@ -9,7 +9,7 @@ import { readState } from './sources.js';
 import { effectiveRules } from './rule-email.js';
 import { applyRuleEmails, readChanges } from './inbox.js';
 import { checkLinks } from './links.js';
-import { START_VALUE, buildReport } from './report.js';
+import { START_VALUE, buildReport, notYet } from './report.js';
 import { finalValue } from './final.js';
 import { sendMail } from './mail.js';
 
@@ -25,6 +25,11 @@ if (process.argv.includes('--test')) {
 const stateFile = new URL('../data/report-state.json', import.meta.url);
 const last = fs.existsSync(stateFile) ? new Date(JSON.parse(fs.readFileSync(stateFile, 'utf8')).last_sent_at) : null;
 const now = new Date();
+const early = notYet(now, process.env.GITHUB_EVENT_NAME);
+if (early) {
+  console.log(early);
+  process.exit(0);
+}
 const istDay = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(d);
 if (last && istDay(last) === istDay(now)) {
   console.log('Today\'s report has already been sent.');

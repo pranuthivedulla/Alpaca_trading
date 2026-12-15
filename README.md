@@ -47,7 +47,7 @@ One link, three views, no login: `?view=karthik` (everything), `?view=family` (o
 - Negative news never triggers a trade.
 - Prices come from one exchange (IEX) and must be under 15 minutes old.
 - US market holidays are not handled. None fall in the pilot week.
-- Scheduled runs on GitHub can start several minutes late.
+- Scheduled runs on GitHub can start many hours late or not at all, so an outside timer also starts them. The report never goes out before 6:30 pm IST on a weekday.
 - A finished trade is a sale that sells every share. A part sale does not count; shares bought in more than one go and sold together count as one trade.
 - Sales are limit orders, never market orders.
 - On the day the pilot is closed, the portfolio is valued at the prices its stocks actually sold for.
