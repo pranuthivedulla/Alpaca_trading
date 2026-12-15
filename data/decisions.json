@@ -2098,5 +2098,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: L3Harris’ advanced propulsion system powered a successful PrSM Increment 4 flight test.",
     "recorded_at": "2026-12-15T17:06:21.922Z"
+  },
+  {
+    "id": 79,
+    "at": "2026-12-15",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-15T17:21:15.929Z"
   }
 ]
