@@ -1,8 +1,9 @@
 {
-  "checked_at": "2026-12-14T20:50:51.457Z",
+  "checked_at": "2026-12-15T14:35:50.526Z",
   "errors": [],
   "ai_calls": {
-    "2026-12-14": 18
+    "2026-12-14": 18,
+    "2026-12-15": 11
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -34,6 +35,15 @@
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and": "2026-12-14T14:03:34.000Z",
     "edgar-JNJ:0000200406-26-000221": "2026-12-14T14:16:17.000Z",
     "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable": "2026-12-14T16:30:00.000Z",
-    "ir-NVDA:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-14T17:00:57.000Z"
+    "ir-NVDA:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-14T17:00:57.000Z",
+    "ir-VRTX:https://investors.vrtx.com/news-releases/news-release-details/vertex-present-jp-morgan-2027-healthcare-conference-january-11": "2026-12-14T21:00:00.000Z",
+    "ir-ORCL:https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx": "2026-12-14T21:05:00.000Z",
+    "edgar-ORCL:0001193125-26-495937": "2026-12-14T21:15:02.000Z",
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-presents-compelling-new-inca033989-data-demonstrating": "2026-12-14T22:45:00.000Z",
+    "ir-HAL:https://ir.halliburton.com/news-releases/news-release-details/halliburton-fourth-quarter-2026-earnings-conference-call": "2026-12-14T22:45:00.000Z",
+    "ir-VSAT:https://investors.viasat.com/news-releases/news-release-details/esa-and-viasat-launch-eleosys-d2d-technology-development-engine": "2026-12-15T11:30:00.000Z",
+    "edgar-SLB:0001193125-26-496712": "2026-12-15T12:00:06.000Z",
+    "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-onesubsea-awarded-sixth-consecutive-umbilical-contract": "2026-12-15T13:08:00.000Z",
+    "ir-AVAV:https://investor.avinc.com/news-releases/news-release-details/p550tm-successfully-completes-mosa-verification-testing": "2026-12-15T14:00:00.000Z"
   }
 }
