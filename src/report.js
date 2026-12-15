@@ -1,5 +1,7 @@
-// Daily report text. Pure: it takes the log and account state and returns a subject and body. It sends nothing.
+// Daily report. Pure: it takes the log and account state and returns a subject, the email layout (html) and a
+// full plain-text version (body) for mail apps that do not show layouts. It sends nothing.
 import { addTradingDays, lastBuyDay, openLots } from './rules.js';
+import { buildHtml } from './report-html.js';
 
 export const START_VALUE = 100000; // practice money at the start of the pilot
 export const TARGET_TRADES = 20;
@@ -234,7 +236,8 @@ export function buildReport({ now, since, decisions, account, positions, news, s
     section('News sources and running cost', [...sourceLines, `- ${count(aiCalls, 'AI call')}. Cost $0.00 (free tier). Hosting $0.00 (free tier).`]),
     `Live dashboard: ${DASHBOARD_URL}`,
   ].join('\n');
+  const html = buildHtml({ now, decisions, recent, equity, cash, positions, rules, stopped, checks, dueToday, overdue, ruleChanges, mailError, final, finalError, notStarted, unconfirmed, names });
   const tail = [bought && count(bought, 'buy'), sold && count(sold, 'sale')].filter(Boolean).join(', ');
   const what = tail || (notStarted ? 'trading has not started yet' : 'no trades');
-  return { subject: `Anchorline daily report, ${day(now)}: ${money(equity)}, ${what}${problems ? ', rule problem' : ''}`, body };
+  return { subject: `Anchorline daily report, ${day(now)}: ${money(equity)}, ${what}${problems ? ', rule problem' : ''}`, body, html };
 }

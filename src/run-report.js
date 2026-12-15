@@ -1,4 +1,4 @@
-// Sends the daily report. With --test it sends the quiet-day SAMPLE to the pilot's own address and nowhere else.
+// Sends the daily report. With --test it sends the busy-day SAMPLE to the pilot's own address and nowhere else.
 import fs from 'node:fs';
 import { loadEnv, brokerFromEnv } from './config.js';
 import { isStopped } from './rules.js';
@@ -16,8 +16,9 @@ import { sendMail } from './mail.js';
 loadEnv();
 
 if (process.argv.includes('--test')) {
-  const text = fs.readFileSync(new URL('../samples/sample-quiet-day.txt', import.meta.url), 'utf8');
-  const id = await sendMail({ to: process.env.EMAIL_FROM, subject: '[TEST] Anchorline daily report: sample with invented figures', text });
+  const text = fs.readFileSync(new URL('../samples/sample-busy-day.txt', import.meta.url), 'utf8');
+  const html = fs.readFileSync(new URL('../samples/sample-busy-day.html', import.meta.url), 'utf8');
+  const id = await sendMail({ to: process.env.EMAIL_FROM, subject: '[TEST] Anchorline daily report: sample with invented figures', text, html });
   console.log(`Test accepted by Gmail for ${process.env.EMAIL_FROM}: ${id}`);
   process.exit(0);
 }
@@ -55,7 +56,7 @@ try {
 } catch (e) {
   finalError = e.message; // the report still goes out; the next one tries again
 }
-const { subject, body } = buildReport({
+const { subject, body, html } = buildReport({
   now, since, decisions,
   account,
   positions,
@@ -70,6 +71,6 @@ const { subject, body } = buildReport({
   links: await checkLinks(recentLinks),
   names: JSON.parse(fs.readFileSync(new URL('../data/companies.json', import.meta.url), 'utf8')),
 });
-await sendMail({ to: process.env.EMAIL_TO, subject, text: body });
+await sendMail({ to: process.env.EMAIL_TO, subject, text: body, html });
 fs.writeFileSync(stateFile, JSON.stringify({ last_sent_at: now.toISOString() }) + '\n');
 console.log(`Report sent: ${subject}`);
