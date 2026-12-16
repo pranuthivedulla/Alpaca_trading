@@ -3101,5 +3101,19 @@
       "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx"
     ],
     "recorded_at": "2026-12-16T16:36:24.136Z"
+  },
+  {
+    "id": 125,
+    "at": "2026-12-16",
+    "symbol": "MU",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx",
+    "sources": [
+      "http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Micron commits $90 million to accelerate infrastructure projects in Boise.",
+    "recorded_at": "2026-12-16T16:51:17.214Z"
   }
 ]
