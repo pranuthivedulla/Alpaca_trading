@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T14:35:44.962Z",
+  "checked_at": "2026-12-16T14:50:55.727Z",
   "errors": [],
   "ai_calls": {
     "2026-12-14": 18,
     "2026-12-15": 17,
-    "2026-12-16": 14
+    "2026-12-16": 15
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -70,6 +70,7 @@
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once": "2026-12-16T13:55:00.000Z",
     "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-missile-sensor-advances-us-army-precision-strike": "2026-12-16T14:00:00.000Z",
     "ir-AVGO:https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data": "2026-12-16T14:00:38.000Z",
-    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": "2026-12-16T14:15:00.000Z"
+    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": "2026-12-16T14:15:00.000Z",
+    "ir-IONQ:https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx": "2026-12-16T10:00:00.000Z"
   }
 }
