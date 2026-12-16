@@ -1,9 +1,10 @@
 {
-  "checked_at": "2026-12-15T20:50:54.330Z",
+  "checked_at": "2026-12-16T14:35:44.962Z",
   "errors": [],
   "ai_calls": {
     "2026-12-14": 18,
-    "2026-12-15": 17
+    "2026-12-15": 17,
+    "2026-12-16": 14
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -52,6 +53,23 @@
     "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Meets-Primary-Endpoint-and-Outperforms-Standard-of-Care-in-Phase-3-Study/default.aspx": "2026-12-15T13:30:00.000Z",
     "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-develop-mobile-long-range-surveillance-system-us-army": "2026-12-15T14:00:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Receives-6B-Foreign-Military-Sales-Contract-Extension-for-Mission-Critical-Communications/default.aspx": "2026-12-15T15:00:00.000Z",
-    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx": "2026-12-15T17:00:00.000Z"
+    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx": "2026-12-15T17:00:00.000Z",
+    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-present-jp-morgan-2027-healthcare-conference": "2026-12-15T21:06:00.000Z",
+    "edgar-ORCL:0001193125-26-497485": "2026-12-15T21:10:12.000Z",
+    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications": "2026-12-15T21:10:28.000Z",
+    "edgar-JPM:0001193125-26-497514": "2026-12-15T21:15:31.000Z",
+    "ir-JPM:https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-declares-preferred-stock-dividends-27": "2026-12-15T21:16:00.000Z",
+    "edgar-RKLB:0001753926-26-002424": "2026-12-15T21:28:13.000Z",
+    "ir-HII:https://ir.hii.com/2026/HIIs-Ingalls-Shipbuilding-Authenticates-Keel-of-Destroyer-John-F--Lehman-DDG-137/default.aspx": "2026-12-15T23:00:00.000Z",
+    "ir-J:https://invest.jacobs.com/news/investor-news/news-details/2026/Jacobs-selected-for-major-capacity-expansion-at-Orlando-International-Airport/default.aspx": "2026-12-16T11:45:00.000Z",
+    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-TALZENNA-Plus-XTANDI-Approved-by-European-Commission-for-Earlier-Metastatic-Prostate-Cancer/default.aspx": "2026-12-16T11:52:00.000Z",
+    "ir-ACM:https://investors.aecom.com/news-releases/news-release-details/aecom-appointed-support-transpower-new-zealands-future-grid": "2026-12-16T11:55:00.000Z",
+    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-marks-decade-innovation-spinal-muscular-atrophy": "2026-12-16T11:59:28.000Z",
+    "ir-JBL:https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx": "2026-12-16T12:30:00.000Z",
+    "edgar-JBL:0001628280-26-079456": "2026-12-16T12:33:12.000Z",
+    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once": "2026-12-16T13:55:00.000Z",
+    "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-missile-sensor-advances-us-army-precision-strike": "2026-12-16T14:00:00.000Z",
+    "ir-AVGO:https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data": "2026-12-16T14:00:38.000Z",
+    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": "2026-12-16T14:15:00.000Z"
   }
 }
