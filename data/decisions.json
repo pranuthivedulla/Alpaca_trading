@@ -3089,5 +3089,17 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-16T16:21:13.410Z"
+  },
+  {
+    "id": 124,
+    "at": "2026-12-16",
+    "symbol": "MU",
+    "action": "NO_TRADE",
+    "rule_version": "v1.0",
+    "reason": "AI scoring failed, so no trade; retried next cycle. Gemini HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+    "retry_ids": [
+      "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx"
+    ],
+    "recorded_at": "2026-12-16T16:36:24.136Z"
   }
 ]
