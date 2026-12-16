@@ -1,27 +1,6 @@
 {
-  "checked_at": "2026-12-16T15:35:47.480Z",
-  "errors": [
-    {
-      "source_id": "ir-NKE",
-      "url": "https://investors.nike.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-AMD",
-      "url": "https://ir.amd.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-DELL",
-      "url": "https://investors.delltechnologies.com/rss/news-releases.xml",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-MRVL",
-      "url": "https://investor.marvell.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    }
-  ],
+  "checked_at": "2026-12-16T15:50:51.441Z",
+  "errors": [],
   "ai_calls": {
     "2026-12-14": 18,
     "2026-12-15": 17,
