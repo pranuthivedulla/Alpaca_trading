@@ -3991,5 +3991,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII advanced the U.S. Navy and allies' hybrid fleet vision with a milestone year in unmanned systems.",
     "recorded_at": "2026-12-17T16:06:08.303Z"
+  },
+  {
+    "id": 169,
+    "at": "2026-12-17",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-17T16:21:41.362Z"
   }
 ]
