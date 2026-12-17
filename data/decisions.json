@@ -3892,19 +3892,19 @@
       "client_order_id": "buy-BA-b1fe152b8fbfb214068647c7"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 32,
+      "avg_price": 151.86,
+      "at": "2026-12-17T14:51:54.7040071Z",
+      "final": true
     },
     "broker_response": {
       "id": "5e6aa948-395b-4f13-9177-f64b959fdd91",
       "client_order_id": "buy-BA-b1fe152b8fbfb214068647c7",
       "created_at": "2026-12-17T14:51:52.033905169Z",
-      "updated_at": "2026-12-17T14:51:52.035097007Z",
-      "submitted_at": "2026-12-17T14:51:52.033905169Z",
-      "filled_at": null,
+      "updated_at": "2026-12-17T14:51:54.705280978Z",
+      "submitted_at": "2026-12-17T14:51:52.043142217Z",
+      "filled_at": "2026-12-17T14:51:54.7040071Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -3916,8 +3916,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "32",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "32",
+      "filled_avg_price": "151.86",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -3926,7 +3926,7 @@
       "time_in_force": "day",
       "limit_price": "153.42",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -3939,5 +3939,19 @@
       "expires_at": "2026-12-17T21:00:00Z"
     },
     "recorded_at": "2026-12-17T14:51:52.064Z"
+  },
+  {
+    "id": 164,
+    "at": "2026-12-17",
+    "symbol": "PFE",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Invites-Public-to-View-and-Listen-to-Webcast-of-February-2-Conference-Call-with-Analysts/default.aspx",
+    "sources": [
+      "https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Invites-Public-to-View-and-Listen-to-Webcast-of-February-2-Conference-Call-with-Analysts/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Pfizer invited the public to view and listen to a webcast of its February 2 conference call with analysts.",
+    "recorded_at": "2026-12-17T15:06:19.800Z"
   }
 ]
