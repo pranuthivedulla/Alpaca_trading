@@ -4015,5 +4015,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-17T16:51:25.961Z"
+  },
+  {
+    "id": 172,
+    "at": "2026-12-17",
+    "symbol": "TXT",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://investor.textron.com/news-releases/news-details/2026/Cessna-Citation-Ascend-Achieves-EASA-Validation-Paving-the-Way-for-European-Deliveries/default.aspx",
+    "sources": [
+      "https://investor.textron.com/news-releases/news-details/2026/Cessna-Citation-Ascend-Achieves-EASA-Validation-Paving-the-Way-for-European-Deliveries/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Cessna Citation Ascend achieves EASA validation, paving the way for European deliveries.",
+    "recorded_at": "2026-12-17T17:06:14.145Z"
   }
 ]

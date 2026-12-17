@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T16:50:56.892Z",
+  "checked_at": "2026-12-17T17:05:46.815Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -11,7 +11,7 @@
     "2026-12-14": 18,
     "2026-12-15": 17,
     "2026-12-16": 17,
-    "2026-12-17": 18
+    "2026-12-17": 19
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -100,6 +100,7 @@
     "edgar-PSN:0001193125-26-500274": "2026-12-17T11:40:51.000Z",
     "ir-BA:http://investors.boeing.com/investors/news/press-release-details/2026/UPS-Orders-20-Boeing-777-and-777-8-Freighters/default.aspx": "2026-12-17T14:43:00.000Z",
     "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Invites-Public-to-View-and-Listen-to-Webcast-of-February-2-Conference-Call-with-Analysts/default.aspx": "2026-12-17T15:00:00.000Z",
-    "ir-HII:https://ir.hii.com/2026/HII-Advances-U-S--Navys-and-Allies-Hybrid-Fleet-Vision-with-Milestone-Year-in-Unmanned-Systems/default.aspx": "2026-12-17T16:00:00.000Z"
+    "ir-HII:https://ir.hii.com/2026/HII-Advances-U-S--Navys-and-Allies-Hybrid-Fleet-Vision-with-Milestone-Year-in-Unmanned-Systems/default.aspx": "2026-12-17T16:00:00.000Z",
+    "ir-TXT:https://investor.textron.com/news-releases/news-details/2026/Cessna-Citation-Ascend-Achieves-EASA-Validation-Paving-the-Way-for-European-Deliveries/default.aspx": "2026-12-17T17:00:00.000Z"
   }
 }
