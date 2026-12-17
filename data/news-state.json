@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T14:36:01.636Z",
+  "checked_at": "2026-12-17T14:51:14.937Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -11,7 +11,7 @@
     "2026-12-14": 18,
     "2026-12-15": 17,
     "2026-12-16": 17,
-    "2026-12-17": 14
+    "2026-12-17": 16
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -95,6 +95,9 @@
     "ir-PANW:https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure": "2026-12-17T14:00:00.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space": "2026-12-17T14:00:32.000Z",
     "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx": "2026-12-17T14:20:00.000Z",
-    "edgar-RKLB:0001753926-26-002444": "2026-12-17T14:24:26.000Z"
+    "edgar-RKLB:0001753926-26-002444": "2026-12-17T14:24:26.000Z",
+    "ir-PSN:https://investors.parsons.com/news-releases/news-release-details/parsons-names-anthony-tony-calderon-next-chief-financial-officer": "2026-12-17T11:30:47.000Z",
+    "edgar-PSN:0001193125-26-500274": "2026-12-17T11:40:51.000Z",
+    "ir-BA:http://investors.boeing.com/investors/news/press-release-details/2026/UPS-Orders-20-Boeing-777-and-777-8-Freighters/default.aspx": "2026-12-17T14:43:00.000Z"
   }
 }
