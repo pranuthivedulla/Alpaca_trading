@@ -4029,5 +4029,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Cessna Citation Ascend achieves EASA validation, paving the way for European deliveries.",
     "recorded_at": "2026-12-17T17:06:14.145Z"
+  },
+  {
+    "id": 173,
+    "at": "2026-12-17",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-17T17:21:30.524Z"
   }
 ]
