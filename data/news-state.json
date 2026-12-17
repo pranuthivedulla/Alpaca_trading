@@ -1,15 +1,10 @@
 {
-  "checked_at": "2026-12-17T15:35:43.227Z",
+  "checked_at": "2026-12-17T15:50:55.885Z",
   "errors": [
     {
       "source_id": "ir-VST",
       "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
       "error": "Response is not an RSS feed."
-    },
-    {
-      "source_id": "ir-NEE",
-      "url": "https://www.investor.nexteraenergy.com/rss/news-releases.xml",
-      "error": "fetch failed"
     }
   ],
   "ai_calls": {
