@@ -1,10 +1,17 @@
 {
-  "checked_at": "2026-12-16T20:50:48.597Z",
-  "errors": [],
+  "checked_at": "2026-12-17T14:36:01.636Z",
+  "errors": [
+    {
+      "source_id": "ir-VST",
+      "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
+      "error": "Response is not an RSS feed."
+    }
+  ],
   "ai_calls": {
     "2026-12-14": 18,
     "2026-12-15": 17,
-    "2026-12-16": 17
+    "2026-12-16": 17,
+    "2026-12-17": 14
   },
   "seen": {
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": "2026-12-11T20:44:00.000Z",
@@ -72,6 +79,22 @@
     "ir-AVGO:https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data": "2026-12-16T14:00:38.000Z",
     "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": "2026-12-16T14:15:00.000Z",
     "ir-IONQ:https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx": "2026-12-16T10:00:00.000Z",
-    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx": "2026-12-16T16:30:00.000Z"
+    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx": "2026-12-16T16:30:00.000Z",
+    "ir-FLR:https://fluorenterprisesinc2023rbcr.q4web.com/news/news-details/2026/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/default.aspx": "2026-12-16T21:02:00.000Z",
+    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-report-fourth-quarter-and-full-year-2026-financial": "2026-12-16T21:06:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results/default.aspx": "2026-12-16T21:30:00.000Z",
+    "edgar-AVGO:0001730168-26-000094": "2026-12-16T21:55:54.000Z",
+    "ir-MDT:https://news.medtronic.com/2026-12-17-Medtronic-expands-coronary-and-peripheral-calcium-management-portfolio-with-investment-in-Spectrumedics": "2026-12-17T11:45:00.000Z",
+    "ir-BMY:https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Report-Results-for-Fourth-Quarter-2026-on-February-2-2027/default.aspx": "2026-12-17T11:59:00.000Z",
+    "ir-GIS:https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Reports-Fiscal-2027-Second-quarter-Results-and-Reaffirms-Full-year-Outlook/default.aspx": "2026-12-17T12:00:00.000Z",
+    "edgar-GIS:0001628280-26-079908": "2026-12-17T12:02:29.000Z",
+    "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-names-bains-michael-sion-chief-strategy-and-development": "2026-12-17T13:30:00.000Z",
+    "ir-LMT:https://investors.lockheedmartin.com/news-releases/news-release-details/pac-3-edgetm-team-completes-seeker-compatibility-test-advancing": "2026-12-17T14:00:00.000Z",
+    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-announces-chief-human-resources-officer-transition": "2026-12-17T14:00:00.000Z",
+    "ir-SMCI:https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx": "2026-12-17T14:00:00.000Z",
+    "ir-PANW:https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure": "2026-12-17T14:00:00.000Z",
+    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space": "2026-12-17T14:00:32.000Z",
+    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx": "2026-12-17T14:20:00.000Z",
+    "edgar-RKLB:0001753926-26-002444": "2026-12-17T14:24:26.000Z"
   }
 }
