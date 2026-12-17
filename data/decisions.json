@@ -4093,5 +4093,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-17T18:56:07.956Z"
+  },
+  {
+    "id": 181,
+    "at": "2026-12-17",
+    "symbol": "NOC",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0",
+    "sources": [
+      "https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Northrop Grumman announced its fourth quarter and full-year 2026 financial results will be released on January 26, 2027.",
+    "recorded_at": "2026-12-17T19:06:06.193Z"
   }
 ]
