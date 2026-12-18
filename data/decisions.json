@@ -4856,5 +4856,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-18T18:21:17.425Z"
+  },
+  {
+    "id": 217,
+    "at": "2026-12-18",
+    "symbol": "HII",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx",
+    "sources": [
+      "https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII's Newport News Shipbuilding delivered Arkansas (SSN 800) to the U.S. Navy.",
+    "recorded_at": "2026-12-18T18:36:07.987Z"
   }
 ]
