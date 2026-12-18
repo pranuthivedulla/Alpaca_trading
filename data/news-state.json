@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T19:50:55.534Z",
+  "checked_at": "2026-12-18T20:05:49.339Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -15,8 +15,6 @@
     "2026-12-18": 7
   },
   "seen": {
-    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": "2026-12-12T20:00:00.000Z",
-    "ir-GILD:https://investors.gilead.com/news/news-details/2026/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures/default.aspx": "2026-12-12T20:03:00.000Z",
     "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-announces-new-data-demonstrating-robust-and-sustained": "2026-12-12T22:00:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-IMAAVY-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/default.aspx": "2026-12-13T14:03:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx": "2026-12-13T22:30:00.000Z",
