@@ -4870,5 +4870,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII's Newport News Shipbuilding delivered Arkansas (SSN 800) to the U.S. Navy.",
     "recorded_at": "2026-12-18T18:36:07.987Z"
+  },
+  {
+    "id": 218,
+    "at": "2026-12-18",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-18T18:45:21.217Z"
   }
 ]
