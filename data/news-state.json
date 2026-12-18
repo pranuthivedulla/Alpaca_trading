@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T20:50:59.472Z",
+  "checked_at": "2026-12-18T14:35:46.633Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -11,15 +11,10 @@
     "2026-12-14": 18,
     "2026-12-15": 17,
     "2026-12-16": 17,
-    "2026-12-17": 20
+    "2026-12-17": 20,
+    "2026-12-18": 5
   },
   "seen": {
-    "edgar-LDOS:0001193125-26-494497": "2026-12-11T21:29:02.000Z",
-    "ir-BMRN:https://investors.biomarin.com/news/news-details/2026/BioMarins-POMBILITI-cipaglucosidase-alfa-atga--OPFOLDA-miglustat-Receive-U-S--Food-and-Drug-Administration-Approval-to-Expand-Treatment-to-Adolescents-12-Years-of-Age-and-Older-With-Late-Onset-Pompe-Disease/default.aspx": "2026-12-11T22:15:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma/default.aspx": "2026-12-12T13:30:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-TECVAYLI-teclistamab-cqyv-plus-TALVEY-talquetamab-tgvs-versus-standard-of-care/default.aspx": "2026-12-12T13:30:00.000Z",
-    "ir-BMY:https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx": "2026-12-12T13:30:00.000Z",
-    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Reduces-Progression-Risk-Versus-Daratumumab-Based-Triplet-in-Earlier-Line-Multiple-Myeloma/default.aspx": "2026-12-12T13:30:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-deep-durable-responses-with-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up/default.aspx": "2026-12-12T16:00:00.000Z",
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": "2026-12-12T20:00:00.000Z",
     "ir-GILD:https://investors.gilead.com/news/news-details/2026/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures/default.aspx": "2026-12-12T20:03:00.000Z",
@@ -101,6 +96,16 @@
     "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Invites-Public-to-View-and-Listen-to-Webcast-of-February-2-Conference-Call-with-Analysts/default.aspx": "2026-12-17T15:00:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Advances-U-S--Navys-and-Allies-Hybrid-Fleet-Vision-with-Milestone-Year-in-Unmanned-Systems/default.aspx": "2026-12-17T16:00:00.000Z",
     "ir-TXT:https://investor.textron.com/news-releases/news-details/2026/Cessna-Citation-Ascend-Achieves-EASA-Validation-Paving-the-Way-for-European-Deliveries/default.aspx": "2026-12-17T17:00:00.000Z",
-    "ir-NOC:https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0": "2026-12-17T19:01:21.000Z"
+    "ir-NOC:https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0": "2026-12-17T19:01:21.000Z",
+    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx": "2026-12-17T21:01:00.000Z",
+    "edgar-MU:0000723125-26-000042": "2026-12-17T21:02:00.000Z",
+    "edgar-GIS:0001628280-26-080045": "2026-12-17T21:02:36.000Z",
+    "edgar-VRTX:0000875320-26-000319": "2026-12-17T21:03:35.000Z",
+    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/regeneron-announces-presentation-45th-annual-jp-morgan": "2026-12-17T21:05:00.000Z",
+    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/regeneron-report-fourth-quarter-and-full-year-2026-financial-and": "2026-12-17T21:10:00.000Z",
+    "ir-NKE:https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results": "2026-12-17T21:15:00.000Z",
+    "edgar-NKE:0000320187-26-000222": "2026-12-17T21:15:11.000Z",
+    "edgar-MU:0000723125-26-000044": "2026-12-18T00:07:14.000Z",
+    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-approved-first-biologic-medicine-japan-treat": "2026-12-18T06:00:00.000Z"
   }
 }
