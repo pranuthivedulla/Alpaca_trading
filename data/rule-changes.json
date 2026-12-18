@@ -1,0 +1,17 @@
+[
+  {
+    "message_id": "<CAM5WtmbXd1DuaW-u+tzjzYiYy2i7c4viG7+_D=6NHS4jU6w7CA@mail.gmail.com>",
+    "received_at": "2026-12-18T14:50:33.000Z",
+    "recorded_at": "2026-12-18T14:51:15.216Z",
+    "key": "cap_pct",
+    "parameter": "Single-stock cap",
+    "old_value": "10%",
+    "new_value": "5%",
+    "value": 0.05,
+    "from": "2026-12-21",
+    "until": null,
+    "applied": true,
+    "refusal_reason": null,
+    "rule_version": "v1.1"
+  }
+]
