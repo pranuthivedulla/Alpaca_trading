@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T15:50:59.799Z",
+  "checked_at": "2026-12-18T16:06:05.585Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -15,7 +15,6 @@
     "2026-12-18": 5
   },
   "seen": {
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-deep-durable-responses-with-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up/default.aspx": "2026-12-12T16:00:00.000Z",
     "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": "2026-12-12T20:00:00.000Z",
     "ir-GILD:https://investors.gilead.com/news/news-details/2026/Anito-cel-Shows-Durable-Disease-Control-as-Multiple-Myeloma-Data-Matures/default.aspx": "2026-12-12T20:03:00.000Z",
     "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-announces-new-data-demonstrating-robust-and-sustained": "2026-12-12T22:00:00.000Z",
