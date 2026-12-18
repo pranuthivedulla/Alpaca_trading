@@ -4934,5 +4934,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-18T20:21:19.848Z"
+  },
+  {
+    "id": 226,
+    "at": "2026-12-18",
+    "symbol": "HII",
+    "kind": "other",
+    "rule_version": "v1.0",
+    "event_url": "https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx",
+    "sources": [
+      "https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII successfully completed acceptance trials for Harrisburg (LPD 30).",
+    "recorded_at": "2026-12-18T20:36:07.947Z"
   }
 ]
