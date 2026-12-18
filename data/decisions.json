@@ -4948,5 +4948,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII successfully completed acceptance trials for Harrisburg (LPD 30).",
     "recorded_at": "2026-12-18T20:36:07.947Z"
+  },
+  {
+    "id": 227,
+    "at": "2026-12-18",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-18T20:51:16.472Z"
   }
 ]
