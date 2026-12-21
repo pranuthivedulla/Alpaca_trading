@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T20:50:59.824Z",
+  "checked_at": "2026-12-21T14:35:43.699Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -12,44 +12,10 @@
     "2026-12-15": 17,
     "2026-12-16": 17,
     "2026-12-17": 20,
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-21": 5
   },
   "seen": {
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-announces-new-data-demonstrating-robust-and-sustained": "2026-12-12T22:00:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-IMAAVY-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/default.aspx": "2026-12-13T14:03:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx": "2026-12-13T22:30:00.000Z",
-    "ir-BMY:https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-Five-Year-Landmark-Survival-Data-for-Breyanzi-in-Second-Line-Large-B-Cell-Lymphoma-and-Highlights-Progress-Across-Its-Next-Generation-CAR-T-Cell-Therapy-Pipeline-at-the-2026-ASH-Annual-Meeting/default.aspx": "2026-12-14T00:00:00.000Z",
-    "ir-BA:http://investors.boeing.com/investors/news/press-release-details/2026/Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets/default.aspx": "2026-12-14T00:08:00.000Z",
-    "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro/default.aspx": "2026-12-14T00:30:00.000Z",
-    "edgar-BKR:0001213900-26-129095": "2026-12-14T11:30:46.000Z",
-    "ir-MDT:https://news.medtronic.com/2026-12-14-Medtronic-completes-acquisition-of-Contego-Medical,-expanding-leadership-in-next-generation-carotid-therapies": "2026-12-14T11:45:00.000Z",
-    "ir-ACM:https://investors.aecom.com/news-releases/news-release-details/aecom-provide-strategic-advisory-services-support-supply-chain": "2026-12-14T11:55:00.000Z",
-    "ir-BMY:https://news.bms.com/news/details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx": "2026-12-14T11:59:00.000Z",
-    "ir-IONQ:https://investors.ionq.com/news/news-details/2026/IonQ-Ranks-No--67-on-2026-Deloitte-Technology-Fast-500-Growing-Revenue-More-Than-1000-in-3-Years/default.aspx": "2026-12-14T12:05:00.000Z",
-    "ir-KTOS:https://ir.kratosdefense.com/news-releases/news-release-details/kratos-receives-approximately-200-million-funding-hypersonic": "2026-12-14T13:00:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Executive-Committee-Retirements-and-Appointments/default.aspx": "2026-12-14T13:00:00.000Z",
-    "ir-GILD:https://investors.gilead.com/news/news-details/2026/U-S--FDA-Accepts-and-EMA-Validates-Applications-for-IslatravirLenacapavir-a-Gilead-and-Merck-Once-Weekly-Oral-Single-Tablet-HIV-Treatment-Regimen/default.aspx": "2026-12-14T13:00:00.000Z",
-    "ir-VSAT:https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys": "2026-12-14T13:30:00.000Z",
-    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-selected-viasat-build-160-satellite-buses-equatys": "2026-12-14T13:30:35.000Z",
-    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and": "2026-12-14T14:03:34.000Z",
-    "edgar-JNJ:0000200406-26-000221": "2026-12-14T14:16:17.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/ordsponor-odronextamab-demonstrates-high-rates-deep-and-durable": "2026-12-14T16:30:00.000Z",
-    "ir-NVDA:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-14T17:00:57.000Z",
-    "ir-VRTX:https://investors.vrtx.com/news-releases/news-release-details/vertex-present-jp-morgan-2027-healthcare-conference-january-11": "2026-12-14T21:00:00.000Z",
-    "ir-ORCL:https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx": "2026-12-14T21:05:00.000Z",
-    "edgar-ORCL:0001193125-26-495937": "2026-12-14T21:15:02.000Z",
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-presents-compelling-new-inca033989-data-demonstrating": "2026-12-14T22:45:00.000Z",
-    "ir-HAL:https://ir.halliburton.com/news-releases/news-release-details/halliburton-fourth-quarter-2026-earnings-conference-call": "2026-12-14T22:45:00.000Z",
-    "ir-VSAT:https://investors.viasat.com/news-releases/news-release-details/esa-and-viasat-launch-eleosys-d2d-technology-development-engine": "2026-12-15T11:30:00.000Z",
-    "edgar-SLB:0001193125-26-496712": "2026-12-15T12:00:06.000Z",
-    "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-onesubsea-awarded-sixth-consecutive-umbilical-contract": "2026-12-15T13:08:00.000Z",
-    "ir-AVAV:https://investor.avinc.com/news-releases/news-release-details/p550tm-successfully-completes-mosa-verification-testing": "2026-12-15T14:00:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-promising-first-data-for-novel-investigational-CALRmutCD3-T-cell-engaging-antibody-in-essential-thrombocythemia/default.aspx": "2026-12-14T22:30:00.000Z",
-    "ir-PSN:https://investors.parsons.com/news-releases/news-release-details/parsons-awarded-95m-classified-pacom-contract": "2026-12-15T11:30:51.000Z",
-    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Reaffirms-Full-Year-2026-Guidance-and-Provides-Full-Year-2027-Guidance/default.aspx": "2026-12-15T11:45:00.000Z",
-    "edgar-PFE:0000078003-26-000139": "2026-12-15T12:05:38.000Z",
-    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-ELREXFIO-Meets-Primary-Endpoint-and-Outperforms-Standard-of-Care-in-Phase-3-Study/default.aspx": "2026-12-15T13:30:00.000Z",
-    "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-develop-mobile-long-range-surveillance-system-us-army": "2026-12-15T14:00:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Receives-6B-Foreign-Military-Sales-Contract-Extension-for-Mission-Critical-Communications/default.aspx": "2026-12-15T15:00:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Advanced-Propulsion-System-Powers-Successful-PrSM-Increment-4-Flight-Test/default.aspx": "2026-12-15T17:00:00.000Z",
     "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-present-jp-morgan-2027-healthcare-conference": "2026-12-15T21:06:00.000Z",
@@ -106,6 +72,11 @@
     "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-approved-first-biologic-medicine-japan-treat": "2026-12-18T06:00:00.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us": "2026-12-18T17:16:01.000Z",
     "ir-HII:https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx": "2026-12-18T18:30:00.000Z",
-    "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z"
+    "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z",
+    "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Breaks-Ground-on-1-Billion-Virginia-Expansion/default.aspx": "2026-12-18T21:00:00.000Z",
+    "ir-JPM:https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-host-fourth-quarter-and-full-year-2026-earnings": "2026-12-18T21:42:00.000Z",
+    "edgar-VST:0001140361-26-048913": "2026-12-21T11:01:38.000Z",
+    "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations/default.aspx": "2026-12-21T12:00:00.000Z",
+    "edgar-AMGN:0001193125-26-504465": "2026-12-21T14:04:48.000Z"
   }
 }
