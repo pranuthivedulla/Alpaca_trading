@@ -5487,5 +5487,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Amgen and Soufflé Therapeutics entered into a broad strategic research collaboration and license agreement to discover and develop targeted siRNA medicines. (Not counted as a contract win: this company is not the supplier.)",
     "recorded_at": "2026-12-21T14:51:19.874Z"
+  },
+  {
+    "id": 239,
+    "at": "2026-12-21",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-21T15:06:01.483Z"
   }
 ]
