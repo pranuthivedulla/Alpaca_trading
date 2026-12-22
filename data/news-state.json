@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T20:50:56.737Z",
+  "checked_at": "2026-12-22T14:35:43.728Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -13,27 +13,10 @@
     "2026-12-16": 17,
     "2026-12-17": 20,
     "2026-12-18": 8,
-    "2026-12-21": 6
+    "2026-12-21": 6,
+    "2026-12-22": 9
   },
   "seen": {
-    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-present-jp-morgan-2027-healthcare-conference": "2026-12-15T21:06:00.000Z",
-    "edgar-ORCL:0001193125-26-497485": "2026-12-15T21:10:12.000Z",
-    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications": "2026-12-15T21:10:28.000Z",
-    "edgar-JPM:0001193125-26-497514": "2026-12-15T21:15:31.000Z",
-    "ir-JPM:https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-declares-preferred-stock-dividends-27": "2026-12-15T21:16:00.000Z",
-    "edgar-RKLB:0001753926-26-002424": "2026-12-15T21:28:13.000Z",
-    "ir-HII:https://ir.hii.com/2026/HIIs-Ingalls-Shipbuilding-Authenticates-Keel-of-Destroyer-John-F--Lehman-DDG-137/default.aspx": "2026-12-15T23:00:00.000Z",
-    "ir-J:https://invest.jacobs.com/news/investor-news/news-details/2026/Jacobs-selected-for-major-capacity-expansion-at-Orlando-International-Airport/default.aspx": "2026-12-16T11:45:00.000Z",
-    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizers-TALZENNA-Plus-XTANDI-Approved-by-European-Commission-for-Earlier-Metastatic-Prostate-Cancer/default.aspx": "2026-12-16T11:52:00.000Z",
-    "ir-ACM:https://investors.aecom.com/news-releases/news-release-details/aecom-appointed-support-transpower-new-zealands-future-grid": "2026-12-16T11:55:00.000Z",
-    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-marks-decade-innovation-spinal-muscular-atrophy": "2026-12-16T11:59:28.000Z",
-    "ir-JBL:https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx": "2026-12-16T12:30:00.000Z",
-    "edgar-JBL:0001628280-26-079456": "2026-12-16T12:33:12.000Z",
-    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once": "2026-12-16T13:55:00.000Z",
-    "ir-LDOS:https://investors.leidos.com/news-releases/news-release-details/leidos-missile-sensor-advances-us-army-precision-strike": "2026-12-16T14:00:00.000Z",
-    "ir-AVGO:https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data": "2026-12-16T14:00:38.000Z",
-    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": "2026-12-16T14:15:00.000Z",
-    "ir-IONQ:https://investors.ionq.com/news/news-details/2026/IonQ-and-Indian-Institute-of-Science-Sign-Memorandum-of-Understanding-to-Establish-Quantum-Center-of-Excellence-in-India/default.aspx": "2026-12-16T10:00:00.000Z",
     "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx": "2026-12-16T16:30:00.000Z",
     "ir-FLR:https://fluorenterprisesinc2023rbcr.q4web.com/news/news-details/2026/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/default.aspx": "2026-12-16T21:02:00.000Z",
     "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-report-fourth-quarter-and-full-year-2026-financial": "2026-12-16T21:06:00.000Z",
@@ -76,6 +59,16 @@
     "edgar-VST:0001140361-26-048913": "2026-12-21T11:01:38.000Z",
     "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations/default.aspx": "2026-12-21T12:00:00.000Z",
     "edgar-AMGN:0001193125-26-504465": "2026-12-21T14:04:48.000Z",
-    "ir-AMGN:https://investors.amgen.com/news-releases/news-release-details/amgen-and-souffle-therapeutics-announce-broad-strategic": "2026-12-21T14:00:00.000Z"
+    "ir-AMGN:https://investors.amgen.com/news-releases/news-release-details/amgen-and-souffle-therapeutics-announce-broad-strategic": "2026-12-21T14:00:00.000Z",
+    "ir-VRTX:https://investors.vrtx.com/news-releases/news-release-details/vertex-provides-update-phase-12-galileo-study-vx-670-myotonic": "2026-12-21T21:02:00.000Z",
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-reports-topline-results-phase-3-true-hs-program": "2026-12-21T21:30:00.000Z",
+    "edgar-IONQ:0001193125-26-506080": "2026-12-22T11:02:15.000Z",
+    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary": "2026-12-22T12:00:00.000Z",
+    "ir-GILD:https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx": "2026-12-22T12:00:00.000Z",
+    "ir-BWXT:https://investors.bwxt.com/news-releases/news-release-details/bwxt-announces-expansion-triso-fuel-manufacturing-capability": "2026-12-22T13:00:00.000Z",
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-present-upcoming-investor-conference-36": "2026-12-22T13:00:00.000Z",
+    "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-begins-three-year-well-intervention-program-venezuela": "2026-12-22T13:08:00.000Z",
+    "ir-HII:https://ir.hii.com/2026/HII-Pledges-Support-for-Aircraft-Carrier-Exhibit-in-Pearl-Harbor/default.aspx": "2026-12-22T13:30:00.000Z",
+    "ir-MRVL:https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms": "2026-12-22T14:00:00.000Z"
   }
 }
