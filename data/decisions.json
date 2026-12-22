@@ -6233,5 +6233,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-22T17:51:21.386Z"
+  },
+  {
+    "id": 289,
+    "at": "2026-12-22",
+    "symbol": "SLB",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results",
+    "sources": [
+      "https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: SLB announced it will hold its fourth-quarter and full-year 2026 results conference call on January 22, 2027.",
+    "recorded_at": "2026-12-22T18:06:01.880Z"
   }
 ]
