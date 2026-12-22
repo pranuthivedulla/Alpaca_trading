@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T16:20:55.618Z",
+  "checked_at": "2026-12-22T16:35:41.655Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -17,7 +17,6 @@
     "2026-12-22": 9
   },
   "seen": {
-    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx": "2026-12-16T16:30:00.000Z",
     "ir-FLR:https://fluorenterprisesinc2023rbcr.q4web.com/news/news-details/2026/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/default.aspx": "2026-12-16T21:02:00.000Z",
     "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/biogen-report-fourth-quarter-and-full-year-2026-financial": "2026-12-16T21:06:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results/default.aspx": "2026-12-16T21:30:00.000Z",
