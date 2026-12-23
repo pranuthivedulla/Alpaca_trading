@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T18:50:50.694Z",
+  "checked_at": "2026-12-23T19:05:40.846Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -18,7 +18,6 @@
     "2026-12-23": 6
   },
   "seen": {
-    "ir-NOC:https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0": "2026-12-17T19:01:21.000Z",
     "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx": "2026-12-17T21:01:00.000Z",
     "edgar-MU:0000723125-26-000042": "2026-12-17T21:02:00.000Z",
     "edgar-GIS:0001628280-26-080045": "2026-12-17T21:02:36.000Z",
