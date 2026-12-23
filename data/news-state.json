@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T14:51:00.496Z",
+  "checked_at": "2026-12-23T15:05:52.824Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -18,7 +18,6 @@
     "2026-12-23": 6
   },
   "seen": {
-    "ir-PFE:https://investors.pfizer.com/Investors/news-events/News/news-details/2026/Pfizer-Invites-Public-to-View-and-Listen-to-Webcast-of-February-2-Conference-Call-with-Analysts/default.aspx": "2026-12-17T15:00:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Advances-U-S--Navys-and-Allies-Hybrid-Fleet-Vision-with-Milestone-Year-in-Unmanned-Systems/default.aspx": "2026-12-17T16:00:00.000Z",
     "ir-TXT:https://investor.textron.com/news-releases/news-details/2026/Cessna-Citation-Ascend-Achieves-EASA-Validation-Paving-the-Way-for-European-Deliveries/default.aspx": "2026-12-17T17:00:00.000Z",
     "ir-NOC:https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-date-fourth-quarter-and-full-year-0": "2026-12-17T19:01:21.000Z",
