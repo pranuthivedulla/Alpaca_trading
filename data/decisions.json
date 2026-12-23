@@ -6848,5 +6848,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-23T19:53:15.415Z"
+  },
+  {
+    "id": 332,
+    "at": "2026-12-23",
+    "symbol": "HII",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx",
+    "sources": [
+      "https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII and GrayMatter Robotics deploy the first physical AI capability at Ingalls Shipbuilding.",
+    "recorded_at": "2026-12-23T20:05:57.663Z"
   }
 ]
