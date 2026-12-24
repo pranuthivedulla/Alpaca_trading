@@ -6905,19 +6905,19 @@
       "client_order_id": "exit-BWXT-1798122940557"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 35,
+      "avg_price": 140.02,
+      "at": "2026-12-24T14:36:09.217595017Z",
+      "final": true
     },
     "broker_response": {
       "id": "54f8e47f-7c0f-40a2-9c12-43d37e2f0810",
       "client_order_id": "exit-BWXT-1798122940557",
       "created_at": "2026-12-24T14:36:07.226723398Z",
-      "updated_at": "2026-12-24T14:36:07.227114425Z",
-      "submitted_at": "2026-12-24T14:36:07.226723398Z",
-      "filled_at": null,
+      "updated_at": "2026-12-24T14:36:09.218979694Z",
+      "submitted_at": "2026-12-24T14:36:07.231117254Z",
+      "filled_at": "2026-12-24T14:36:09.217595017Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -6929,8 +6929,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "35",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "35",
+      "filled_avg_price": "140.02",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -6939,7 +6939,7 @@
       "time_in_force": "day",
       "limit_price": "138.98",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -6971,19 +6971,19 @@
       "client_order_id": "exit-PANW-1798122940557"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 10,
+      "avg_price": 500.1,
+      "at": "2026-12-24T14:36:13.682802923Z",
+      "final": true
     },
     "broker_response": {
       "id": "8ee720fb-0bfc-4048-a51e-4627d0e63d91",
       "client_order_id": "exit-PANW-1798122940557",
       "created_at": "2026-12-24T14:36:07.374016178Z",
-      "updated_at": "2026-12-24T14:36:07.374316568Z",
-      "submitted_at": "2026-12-24T14:36:07.374016178Z",
-      "filled_at": null,
+      "updated_at": "2026-12-24T14:36:13.684091684Z",
+      "submitted_at": "2026-12-24T14:36:07.390546651Z",
+      "filled_at": "2026-12-24T14:36:13.682802923Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -6995,8 +6995,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "10",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "10",
+      "filled_avg_price": "500.1",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -7005,7 +7005,7 @@
       "time_in_force": "day",
       "limit_price": "496.17",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -7055,19 +7055,19 @@
       "client_order_id": "buy-INCY-3c4e51ecce461bae738c2be8"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 43,
+      "avg_price": 114.69,
+      "at": "2026-12-24T14:36:08.732284476Z",
+      "final": true
     },
     "broker_response": {
       "id": "82558fc0-76b5-4c45-9b0d-05694e11095a",
       "client_order_id": "buy-INCY-3c4e51ecce461bae738c2be8",
       "created_at": "2026-12-24T14:36:07.524520584Z",
-      "updated_at": "2026-12-24T14:36:07.525791741Z",
-      "submitted_at": "2026-12-24T14:36:07.524520584Z",
-      "filled_at": null,
+      "updated_at": "2026-12-24T14:36:08.733625763Z",
+      "submitted_at": "2026-12-24T14:36:07.545872418Z",
+      "filled_at": "2026-12-24T14:36:08.732284476Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -7079,8 +7079,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "43",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "43",
+      "filled_avg_price": "114.69",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -7089,7 +7089,7 @@
       "time_in_force": "day",
       "limit_price": "115.55",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -7102,5 +7102,13 @@
       "expires_at": "2026-12-24T18:00:00Z"
     },
     "recorded_at": "2026-12-24T14:36:07.567Z"
+  },
+  {
+    "id": 340,
+    "at": "2026-12-24",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-24T14:51:08.449Z"
   }
 ]
