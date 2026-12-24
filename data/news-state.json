@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T17:05:41.657Z",
+  "checked_at": "2026-12-24T17:20:52.009Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -19,7 +19,6 @@
     "2026-12-24": 2
   },
   "seen": {
-    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us": "2026-12-18T17:16:01.000Z",
     "ir-HII:https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx": "2026-12-18T18:30:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Breaks-Ground-on-1-Billion-Virginia-Expansion/default.aspx": "2026-12-18T21:00:00.000Z",
