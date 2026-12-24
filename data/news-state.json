@@ -1,6 +1,26 @@
 {
-  "checked_at": "2026-12-24T20:05:48.674Z",
+  "checked_at": "2026-12-24T20:21:05.762Z",
   "errors": [
+    {
+      "source_id": "ir-NKE",
+      "url": "https://investors.nike.com/news-events/press-releases/rss",
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "ir-AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/rss",
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "ir-DELL",
+      "url": "https://investors.delltechnologies.com/rss/news-releases.xml",
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "ir-MRVL",
+      "url": "https://investor.marvell.com/news-events/press-releases/rss",
+      "error": "HTTP 403"
+    },
     {
       "source_id": "ir-VST",
       "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
