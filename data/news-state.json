@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T18:20:59.285Z",
+  "checked_at": "2026-12-24T18:35:40.726Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -19,7 +19,6 @@
     "2026-12-24": 2
   },
   "seen": {
-    "ir-HII:https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx": "2026-12-18T18:30:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Breaks-Ground-on-1-Billion-Virginia-Expansion/default.aspx": "2026-12-18T21:00:00.000Z",
     "ir-JPM:https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-host-fourth-quarter-and-full-year-2026-earnings": "2026-12-18T21:42:00.000Z",
