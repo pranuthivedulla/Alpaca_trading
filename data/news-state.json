@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-24T20:21:05.762Z",
+  "checked_at": "2026-12-24T20:35:58.500Z",
   "errors": [
-    {
-      "source_id": "ir-NKE",
-      "url": "https://investors.nike.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-AMD",
-      "url": "https://ir.amd.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-DELL",
-      "url": "https://investors.delltechnologies.com/rss/news-releases.xml",
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "ir-MRVL",
-      "url": "https://investor.marvell.com/news-events/press-releases/rss",
-      "error": "HTTP 403"
-    },
     {
       "source_id": "ir-VST",
       "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
@@ -39,7 +19,6 @@
     "2026-12-24": 2
   },
   "seen": {
-    "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z",
     "ir-LHX:https://investors.l3harris.com/news/news-details/2026/L3Harris-Breaks-Ground-on-1-Billion-Virginia-Expansion/default.aspx": "2026-12-18T21:00:00.000Z",
     "ir-JPM:https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-host-fourth-quarter-and-full-year-2026-earnings": "2026-12-18T21:42:00.000Z",
     "edgar-VST:0001140361-26-048913": "2026-12-21T11:01:38.000Z",
