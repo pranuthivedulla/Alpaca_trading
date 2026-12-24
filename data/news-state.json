@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T20:50:52.200Z",
+  "checked_at": "2026-12-24T14:35:40.557Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -15,19 +15,10 @@
     "2026-12-18": 8,
     "2026-12-21": 6,
     "2026-12-22": 10,
-    "2026-12-23": 7
+    "2026-12-23": 7,
+    "2026-12-24": 2
   },
   "seen": {
-    "ir-MU:http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx": "2026-12-17T21:01:00.000Z",
-    "edgar-MU:0000723125-26-000042": "2026-12-17T21:02:00.000Z",
-    "edgar-GIS:0001628280-26-080045": "2026-12-17T21:02:36.000Z",
-    "edgar-VRTX:0000875320-26-000319": "2026-12-17T21:03:35.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/regeneron-announces-presentation-45th-annual-jp-morgan": "2026-12-17T21:05:00.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/regeneron-report-fourth-quarter-and-full-year-2026-financial-and": "2026-12-17T21:10:00.000Z",
-    "ir-NKE:https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results": "2026-12-17T21:15:00.000Z",
-    "edgar-NKE:0000320187-26-000222": "2026-12-17T21:15:11.000Z",
-    "edgar-MU:0000723125-26-000044": "2026-12-18T00:07:14.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-approved-first-biologic-medicine-japan-treat": "2026-12-18T06:00:00.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-launches-first-mission-under-record-266m-contract-us": "2026-12-18T17:16:01.000Z",
     "ir-HII:https://ir.hii.com/2026/HIIs-Newport-News-Shipbuilding-Delivers-Arkansas-SSN-800-to-the-U-S--Navy/default.aspx": "2026-12-18T18:30:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Successfully-Completes-Acceptance-Trials-for-Harrisburg-LPD-30/default.aspx": "2026-12-18T20:28:00.000Z",
@@ -55,6 +46,8 @@
     "edgar-VST:0001140361-26-049274": "2026-12-22T22:16:15.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft": "2026-12-23T06:35:57.000Z",
     "ir-PANW:https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic": "2026-12-23T14:00:00.000Z",
-    "ir-HII:https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx": "2026-12-23T20:00:00.000Z"
+    "ir-HII:https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx": "2026-12-23T20:00:00.000Z",
+    "edgar-CACI:0001628280-26-081141": "2026-12-23T21:20:18.000Z",
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z"
   }
 }
