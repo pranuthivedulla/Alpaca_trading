@@ -7600,5 +7600,23 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-25T17:36:05.524Z"
+  },
+  {
+    "id": 392,
+    "at": "2026-12-25",
+    "symbol": "INCY",
+    "kind": "exit",
+    "rule_version": "v1.1",
+    "action": "NO_TRADE",
+    "reason": "Exit is due; a sell order for INCY is already open.",
+    "recorded_at": "2026-12-25T17:51:05.115Z"
+  },
+  {
+    "id": 393,
+    "at": "2026-12-25",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-25T17:51:05.115Z"
   }
 ]
