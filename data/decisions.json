@@ -7917,19 +7917,19 @@
       "client_order_id": "buy-JNJ-165bad9695d500eed438b845"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 19,
+      "avg_price": 258.464211,
+      "at": "2026-12-28T14:38:42.723087397Z",
+      "final": true
     },
     "broker_response": {
       "id": "a6e35a71-cc15-4545-a48e-6a8f1ed5168d",
       "client_order_id": "buy-JNJ-165bad9695d500eed438b845",
       "created_at": "2026-12-28T14:36:33.541843186Z",
-      "updated_at": "2026-12-28T14:36:33.542858539Z",
-      "submitted_at": "2026-12-28T14:36:33.541843186Z",
-      "filled_at": null,
+      "updated_at": "2026-12-28T14:38:42.724624457Z",
+      "submitted_at": "2026-12-28T14:36:33.888916254Z",
+      "filled_at": "2026-12-28T14:38:42.723087397Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -7941,8 +7941,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "19",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "19",
+      "filled_avg_price": "258.464211",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -7951,7 +7951,7 @@
       "time_in_force": "day",
       "limit_price": "260.98",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -7964,5 +7964,13 @@
       "expires_at": "2026-12-28T21:00:00Z"
     },
     "recorded_at": "2026-12-28T14:36:33.581Z"
+  },
+  {
+    "id": 424,
+    "at": "2026-12-28",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-28T14:51:12.663Z"
   }
 ]
