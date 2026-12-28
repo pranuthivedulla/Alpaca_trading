@@ -7329,7 +7329,7 @@
       "client_order_id": "exit-INCY-1798209337943"
     },
     "fill": {
-      "status": "accepted",
+      "status": "new",
       "qty": 0,
       "avg_price": null,
       "at": null,
@@ -7338,9 +7338,9 @@
     "broker_response": {
       "id": "7fee7246-e40c-4015-99b5-b11490f7ce1c",
       "client_order_id": "exit-INCY-1798209337943",
-      "created_at": "2026-12-25T14:35:53.852393394Z",
-      "updated_at": "2026-12-25T14:35:53.852772142Z",
-      "submitted_at": "2026-12-25T14:35:53.852393394Z",
+      "created_at": "2026-12-25T14:35:53.852393Z",
+      "updated_at": "2026-12-28T09:01:56.108070942Z",
+      "submitted_at": "2026-12-28T09:01:56.107536162Z",
       "filled_at": null,
       "expired_at": null,
       "canceled_at": null,
@@ -7363,7 +7363,7 @@
       "time_in_force": "day",
       "limit_price": "113.79",
       "stop_price": null,
-      "status": "accepted",
+      "status": "new",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
