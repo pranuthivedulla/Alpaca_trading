@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T17:50:52.033Z",
+  "checked_at": "2026-12-28T18:05:44.306Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -21,7 +21,6 @@
     "2026-12-28": 5
   },
   "seen": {
-    "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results": "2026-12-22T18:00:00.000Z",
     "ir-GILD:https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-to-Present-at-Upcoming-J-P--Morgan-2027-Healthcare-Conference/default.aspx": "2026-12-22T21:05:00.000Z",
     "ir-BWXT:https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-announces-new-375-million-share-repurchase": "2026-12-22T21:10:00.000Z",
     "edgar-BWXT:0001104659-26-140084": "2026-12-22T21:10:36.000Z",
