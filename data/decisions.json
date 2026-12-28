@@ -7329,19 +7329,19 @@
       "client_order_id": "exit-INCY-1798209337943"
     },
     "fill": {
-      "status": "new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 43,
+      "avg_price": 114.25,
+      "at": "2026-12-28T14:34:26.107407552Z",
+      "final": true
     },
     "broker_response": {
       "id": "7fee7246-e40c-4015-99b5-b11490f7ce1c",
       "client_order_id": "exit-INCY-1798209337943",
       "created_at": "2026-12-25T14:35:53.852393Z",
-      "updated_at": "2026-12-28T09:01:56.108070942Z",
+      "updated_at": "2026-12-28T14:34:26.109482654Z",
       "submitted_at": "2026-12-28T09:01:56.107536162Z",
-      "filled_at": null,
+      "filled_at": "2026-12-28T14:34:26.107407552Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -7353,8 +7353,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "43",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "43",
+      "filled_avg_price": "114.25",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -7363,7 +7363,7 @@
       "time_in_force": "day",
       "limit_price": "113.79",
       "stop_price": null,
-      "status": "new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -7852,5 +7852,117 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-25T20:51:05.263Z"
+  },
+  {
+    "id": 420,
+    "at": "2026-12-28",
+    "symbol": "RKLB",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th",
+    "sources": [
+      "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Rocket Lab successfully completed its final Electron mission of 2026, reaching a total of 26 launches for the year with 100 percent mission success.",
+    "recorded_at": "2026-12-28T14:36:33.581Z"
+  },
+  {
+    "id": 421,
+    "at": "2026-12-28",
+    "symbol": "BIIB",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://investors.biogen.com/news-releases/news-release-details/leqembir-lecanemab-subcutaneous-formulation-launched-china",
+    "sources": [
+      "https://investors.biogen.com/news-releases/news-release-details/leqembir-lecanemab-subcutaneous-formulation-launched-china"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: LEQEMBI subcutaneous formulation was launched in China as an initiation treatment for early Alzheimer's disease.",
+    "recorded_at": "2026-12-28T14:36:33.581Z"
+  },
+  {
+    "id": 422,
+    "at": "2026-12-28",
+    "symbol": "BKR",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx",
+    "sources": [
+      "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Baker Hughes announced dates for its fourth-quarter and full-year 2026 earnings release and webcast.",
+    "recorded_at": "2026-12-28T14:36:33.581Z"
+  },
+  {
+    "id": 423,
+    "at": "2026-12-28",
+    "symbol": "JNJ",
+    "kind": "contract",
+    "rule_version": "v1.1",
+    "event_url": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx",
+    "sources": [
+      "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx"
+    ],
+    "action": "BUY",
+    "reason": "Strong contract news with 1 approved source. Size 19 at limit 260.98 (4.9% of equity; held 0.0% before this order). News: Johnson & Johnson completed the acquisition of Ollin Biosciences to strengthen its ophthalmology pipeline.",
+    "order": {
+      "symbol": "JNJ",
+      "qty": 19,
+      "side": "buy",
+      "type": "limit",
+      "time_in_force": "day",
+      "limit_price": 260.98,
+      "client_order_id": "buy-JNJ-165bad9695d500eed438b845"
+    },
+    "fill": {
+      "status": "pending_new",
+      "qty": 0,
+      "avg_price": null,
+      "at": null,
+      "final": false
+    },
+    "broker_response": {
+      "id": "a6e35a71-cc15-4545-a48e-6a8f1ed5168d",
+      "client_order_id": "buy-JNJ-165bad9695d500eed438b845",
+      "created_at": "2026-12-28T14:36:33.541843186Z",
+      "updated_at": "2026-12-28T14:36:33.542858539Z",
+      "submitted_at": "2026-12-28T14:36:33.541843186Z",
+      "filled_at": null,
+      "expired_at": null,
+      "canceled_at": null,
+      "failed_at": null,
+      "replaced_at": null,
+      "replaced_by": null,
+      "replaces": null,
+      "asset_id": "ef9adcc6-6bce-452b-af5f-4a87e7f19131",
+      "symbol": "JNJ",
+      "asset_class": "us_equity",
+      "notional": null,
+      "qty": "19",
+      "filled_qty": "0",
+      "filled_avg_price": null,
+      "order_class": "",
+      "order_type": "limit",
+      "type": "limit",
+      "side": "buy",
+      "position_intent": "buy_to_open",
+      "time_in_force": "day",
+      "limit_price": "260.98",
+      "stop_price": null,
+      "status": "pending_new",
+      "extended_hours": false,
+      "legs": null,
+      "trail_percent": null,
+      "trail_price": null,
+      "hwm": null,
+      "subtag": null,
+      "origin": "client",
+      "broker_reason": null,
+      "source": null,
+      "expires_at": "2026-12-28T21:00:00Z"
+    },
+    "recorded_at": "2026-12-28T14:36:33.581Z"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T20:50:49.134Z",
+  "checked_at": "2026-12-28T14:35:44.820Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -17,23 +17,10 @@
     "2026-12-22": 10,
     "2026-12-23": 7,
     "2026-12-24": 2,
-    "2026-12-25": 0
+    "2026-12-25": 0,
+    "2026-12-28": 4
   },
   "seen": {
-    "edgar-VST:0001140361-26-048913": "2026-12-21T11:01:38.000Z",
-    "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations/default.aspx": "2026-12-21T12:00:00.000Z",
-    "edgar-AMGN:0001193125-26-504465": "2026-12-21T14:04:48.000Z",
-    "ir-AMGN:https://investors.amgen.com/news-releases/news-release-details/amgen-and-souffle-therapeutics-announce-broad-strategic": "2026-12-21T14:00:00.000Z",
-    "ir-VRTX:https://investors.vrtx.com/news-releases/news-release-details/vertex-provides-update-phase-12-galileo-study-vx-670-myotonic": "2026-12-21T21:02:00.000Z",
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-reports-topline-results-phase-3-true-hs-program": "2026-12-21T21:30:00.000Z",
-    "edgar-IONQ:0001193125-26-506080": "2026-12-22T11:02:15.000Z",
-    "ir-REGN:https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary": "2026-12-22T12:00:00.000Z",
-    "ir-GILD:https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx": "2026-12-22T12:00:00.000Z",
-    "ir-BWXT:https://investors.bwxt.com/news-releases/news-release-details/bwxt-announces-expansion-triso-fuel-manufacturing-capability": "2026-12-22T13:00:00.000Z",
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-present-upcoming-investor-conference-36": "2026-12-22T13:00:00.000Z",
-    "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-begins-three-year-well-intervention-program-venezuela": "2026-12-22T13:08:00.000Z",
-    "ir-HII:https://ir.hii.com/2026/HII-Pledges-Support-for-Aircraft-Carrier-Exhibit-in-Pearl-Harbor/default.aspx": "2026-12-22T13:30:00.000Z",
-    "ir-MRVL:https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms": "2026-12-22T14:00:00.000Z",
     "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results": "2026-12-22T18:00:00.000Z",
     "ir-GILD:https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-to-Present-at-Upcoming-J-P--Morgan-2027-Healthcare-Conference/default.aspx": "2026-12-22T21:05:00.000Z",
     "ir-BWXT:https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-announces-new-375-million-share-repurchase": "2026-12-22T21:10:00.000Z",
@@ -44,6 +31,10 @@
     "ir-PANW:https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic": "2026-12-23T14:00:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx": "2026-12-23T20:00:00.000Z",
     "edgar-CACI:0001628280-26-081141": "2026-12-23T21:20:18.000Z",
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z"
+    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z",
+    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th": "2026-12-27T15:16:05.000Z",
+    "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/leqembir-lecanemab-subcutaneous-formulation-launched-china": "2026-12-27T23:30:29.000Z",
+    "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx": "2026-12-28T12:00:00.000Z",
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx": "2026-12-28T13:00:00.000Z"
   }
 }
