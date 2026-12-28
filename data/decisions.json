@@ -7986,5 +7986,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII Mission Technologies announced leadership updates to support continued growth.",
     "recorded_at": "2026-12-28T15:06:06.033Z"
+  },
+  {
+    "id": 426,
+    "at": "2026-12-28",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-28T15:21:11.854Z"
   }
 ]
