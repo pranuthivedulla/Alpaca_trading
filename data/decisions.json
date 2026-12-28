@@ -7972,5 +7972,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-28T14:51:12.663Z"
+  },
+  {
+    "id": 425,
+    "at": "2026-12-28",
+    "symbol": "HII",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx",
+    "sources": [
+      "https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: HII Mission Technologies announced leadership updates to support continued growth.",
+    "recorded_at": "2026-12-28T15:06:06.033Z"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T14:50:57.085Z",
+  "checked_at": "2026-12-28T15:05:43.497Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -18,7 +18,7 @@
     "2026-12-23": 7,
     "2026-12-24": 2,
     "2026-12-25": 0,
-    "2026-12-28": 4
+    "2026-12-28": 5
   },
   "seen": {
     "ir-SLB:https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results": "2026-12-22T18:00:00.000Z",
@@ -35,6 +35,7 @@
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th": "2026-12-27T15:16:05.000Z",
     "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/leqembir-lecanemab-subcutaneous-formulation-launched-china": "2026-12-27T23:30:29.000Z",
     "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx": "2026-12-28T12:00:00.000Z",
-    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx": "2026-12-28T13:00:00.000Z"
+    "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx": "2026-12-28T13:00:00.000Z",
+    "ir-HII:https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx": "2026-12-28T15:00:00.000Z"
   }
 }
