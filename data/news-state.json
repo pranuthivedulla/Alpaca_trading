@@ -1,6 +1,11 @@
 {
-  "checked_at": "2026-12-28T20:51:12.015Z",
+  "checked_at": "2026-12-29T14:35:45.410Z",
   "errors": [
+    {
+      "source_id": "ir-NEE",
+      "url": "https://www.investor.nexteraenergy.com/rss/news-releases.xml",
+      "error": "HTTP 503"
+    },
     {
       "source_id": "ir-VST",
       "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
@@ -18,16 +23,10 @@
     "2026-12-23": 7,
     "2026-12-24": 2,
     "2026-12-25": 0,
-    "2026-12-28": 5
+    "2026-12-28": 5,
+    "2026-12-29": 0
   },
   "seen": {
-    "ir-GILD:https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-to-Present-at-Upcoming-J-P--Morgan-2027-Healthcare-Conference/default.aspx": "2026-12-22T21:05:00.000Z",
-    "ir-BWXT:https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-announces-new-375-million-share-repurchase": "2026-12-22T21:10:00.000Z",
-    "edgar-BWXT:0001104659-26-140084": "2026-12-22T21:10:36.000Z",
-    "edgar-KTOS:0001069258-26-000093": "2026-12-22T21:15:48.000Z",
-    "edgar-VST:0001140361-26-049274": "2026-12-22T22:16:15.000Z",
-    "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft": "2026-12-23T06:35:57.000Z",
-    "ir-PANW:https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic": "2026-12-23T14:00:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx": "2026-12-23T20:00:00.000Z",
     "edgar-CACI:0001628280-26-081141": "2026-12-23T21:20:18.000Z",
     "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z",
