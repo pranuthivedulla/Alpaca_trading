@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T19:50:49.471Z",
+  "checked_at": "2026-12-29T20:05:41.519Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -22,7 +22,6 @@
     "2026-12-29": 0
   },
   "seen": {
-    "ir-HII:https://ir.hii.com/2026/HII-and-GrayMatter-Robotics-Deploy-First-Physical-AI-Capability-at-Ingalls-Shipbuilding/default.aspx": "2026-12-23T20:00:00.000Z",
     "edgar-CACI:0001628280-26-081141": "2026-12-23T21:20:18.000Z",
     "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th": "2026-12-27T15:16:05.000Z",
