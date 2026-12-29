@@ -8189,19 +8189,19 @@
       "client_order_id": "exit-JNJ-1798554945410"
     },
     "fill": {
-      "status": "pending_new",
-      "qty": 0,
-      "avg_price": null,
-      "at": null,
-      "final": false
+      "status": "filled",
+      "qty": 19,
+      "avg_price": 258.58,
+      "at": "2026-12-29T14:36:06.323111453Z",
+      "final": true
     },
     "broker_response": {
       "id": "2a0709f4-db4c-4517-934b-abe7bb8cca47",
       "client_order_id": "exit-JNJ-1798554945410",
       "created_at": "2026-12-29T14:36:00.172440621Z",
-      "updated_at": "2026-12-29T14:36:00.173291627Z",
-      "submitted_at": "2026-12-29T14:36:00.172440621Z",
-      "filled_at": null,
+      "updated_at": "2026-12-29T14:36:06.32445429Z",
+      "submitted_at": "2026-12-29T14:36:04.663461048Z",
+      "filled_at": "2026-12-29T14:36:06.323111453Z",
       "expired_at": null,
       "canceled_at": null,
       "failed_at": null,
@@ -8213,8 +8213,8 @@
       "asset_class": "us_equity",
       "notional": null,
       "qty": "19",
-      "filled_qty": "0",
-      "filled_avg_price": null,
+      "filled_qty": "19",
+      "filled_avg_price": "258.58",
       "order_class": "",
       "order_type": "limit",
       "type": "limit",
@@ -8223,7 +8223,7 @@
       "time_in_force": "day",
       "limit_price": "256.15",
       "stop_price": null,
-      "status": "pending_new",
+      "status": "filled",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
@@ -8244,5 +8244,13 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-29T14:36:00.192Z"
+  },
+  {
+    "id": 451,
+    "at": "2026-12-29",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-29T14:51:09.201Z"
   }
 ]
