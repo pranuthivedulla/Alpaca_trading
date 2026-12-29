@@ -1,11 +1,6 @@
 {
-  "checked_at": "2026-12-29T15:35:46.573Z",
+  "checked_at": "2026-12-29T15:51:22.698Z",
   "errors": [
-    {
-      "source_id": "ir-NEE",
-      "url": "https://www.investor.nexteraenergy.com/rss/news-releases.xml",
-      "error": "HTTP 503"
-    },
     {
       "source_id": "ir-VST",
       "url": "https://investor.vistracorp.com/index.php?s=43&pagetemplate=rss",
