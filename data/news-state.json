@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T20:50:51.496Z",
+  "checked_at": "2026-12-30T14:35:46.830Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -19,15 +19,15 @@
     "2026-12-24": 2,
     "2026-12-25": 0,
     "2026-12-28": 5,
-    "2026-12-29": 0
+    "2026-12-29": 0,
+    "2026-12-30": 1
   },
   "seen": {
-    "edgar-CACI:0001628280-26-081141": "2026-12-23T21:20:18.000Z",
-    "ir-INCY:https://investor.incyte.com/news-releases/news-release-details/incyte-japan-announces-approval-niktimvor-axatilimab-treatment": "2026-12-24T05:15:00.000Z",
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th": "2026-12-27T15:16:05.000Z",
     "ir-BIIB:https://investors.biogen.com/news-releases/news-release-details/leqembir-lecanemab-subcutaneous-formulation-launched-china": "2026-12-27T23:30:29.000Z",
     "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx": "2026-12-28T12:00:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx": "2026-12-28T13:00:00.000Z",
-    "ir-HII:https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx": "2026-12-28T15:00:00.000Z"
+    "ir-HII:https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx": "2026-12-28T15:00:00.000Z",
+    "ir-IBM:https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem": "2026-12-29T23:44:00.000Z"
   }
 }

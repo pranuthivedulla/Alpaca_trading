@@ -8444,5 +8444,19 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-29T20:51:07.047Z"
+  },
+  {
+    "id": 476,
+    "at": "2026-12-30",
+    "symbol": "IBM",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem",
+    "sources": [
+      "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: IBM announced a collaboration with the State of California to advance its quantum ecosystem and fuel innovation.",
+    "recorded_at": "2026-12-30T14:36:11.214Z"
   }
 ]
