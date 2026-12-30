@@ -8458,5 +8458,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: IBM announced a collaboration with the State of California to advance its quantum ecosystem and fuel innovation.",
     "recorded_at": "2026-12-30T14:36:11.214Z"
+  },
+  {
+    "id": 477,
+    "at": "2026-12-30",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-30T14:51:16.073Z"
   }
 ]
