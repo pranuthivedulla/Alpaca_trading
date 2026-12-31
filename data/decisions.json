@@ -8694,5 +8694,13 @@
     "action": "NO_TRADE",
     "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Eli Lilly introduced a new savings offer providing eligible self-pay patients with a $100 discount on their first two monthly fills of Zepbound.",
     "recorded_at": "2026-12-31T14:36:02.725Z"
+  },
+  {
+    "id": 505,
+    "at": "2026-12-31",
+    "action": "NO_TRADE",
+    "symbol": null,
+    "reason": "No approved-source news this cycle.",
+    "recorded_at": "2026-12-31T14:51:12.085Z"
   }
 ]
