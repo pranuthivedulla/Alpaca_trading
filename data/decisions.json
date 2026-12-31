@@ -8666,5 +8666,33 @@
     "symbol": null,
     "reason": "No approved-source news this cycle.",
     "recorded_at": "2026-12-30T20:51:07.340Z"
+  },
+  {
+    "id": 503,
+    "at": "2026-12-31",
+    "symbol": "NKE",
+    "kind": "earnings",
+    "rule_version": "v1.1",
+    "event_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: earnings, surprise: n/a). News: Nike reported second quarter net income of $543 million on revenues of $11,023 million.",
+    "recorded_at": "2026-12-31T14:36:02.725Z"
+  },
+  {
+    "id": 504,
+    "at": "2026-12-31",
+    "symbol": "LLY",
+    "kind": "other",
+    "rule_version": "v1.1",
+    "event_url": "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer",
+    "sources": [
+      "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer"
+    ],
+    "action": "NO_TRADE",
+    "reason": "Not strong news under the approved list (kind: other, surprise: n/a). News: Eli Lilly introduced a new savings offer providing eligible self-pay patients with a $100 discount on their first two monthly fills of Zepbound.",
+    "recorded_at": "2026-12-31T14:36:02.725Z"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T20:50:50.740Z",
+  "checked_at": "2026-12-31T14:35:39.446Z",
   "errors": [
     {
       "source_id": "ir-VST",
@@ -20,7 +20,8 @@
     "2026-12-25": 0,
     "2026-12-28": 5,
     "2026-12-29": 0,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 2
   },
   "seen": {
     "ir-RKLB:https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th": "2026-12-27T15:16:05.000Z",
@@ -28,6 +29,8 @@
     "ir-BKR:https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx": "2026-12-28T12:00:00.000Z",
     "ir-JNJ:https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx": "2026-12-28T13:00:00.000Z",
     "ir-HII:https://ir.hii.com/2026/HII-Mission-Technologies-Announces-Leadership-Updates-to-Support-Continued-Growth/default.aspx": "2026-12-28T15:00:00.000Z",
-    "ir-IBM:https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem": "2026-12-29T23:44:00.000Z"
+    "ir-IBM:https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem": "2026-12-29T23:44:00.000Z",
+    "edgar-NKE:0000320187-26-000235": "2026-12-30T21:30:46.000Z",
+    "ir-LLY:https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer": "2026-12-31T11:45:00.000Z"
   }
 }
